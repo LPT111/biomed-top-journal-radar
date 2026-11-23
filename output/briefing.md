@@ -1,32 +1,32 @@
-# 全医学科学新闻雷达｜2026-11-22 11:28:15
+# 全医学科学新闻雷达｜2026-11-23 11:59:32
 
 - 今日新闻：20 条
 - 中文来源：5 条
 - 国际来源：15 条
 - 顶刊论文：12 条
-- RCT/临床试验：17 条
+- RCT/临床试验：15 条
 
 > RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 ## 今日 20 条
-1. 免疫细胞治疗剂‘Immuncell-LC’，延长胶质母细胞瘤的无进展生存时间1.5倍
-   - 来源：Bing News CN｜类型：RCT｜分数：51
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20161010006223%2fzh-CN&c=11278476615568585247&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
-2. 从“胡子月”看男性健康：临床试验如何为癌症治疗寻找新出路 ｜#科学资讯# #医学# #癌症研究#
-   - 来源：Bing News CN｜类型：Clinical trial｜分数：39
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150377c43a6bf642fa98f3eb1cf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1096362972_122154728&c=3111455670723994433&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
-3. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
+1. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba25b81e44aa91d44655885ca2bf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 从实验室到临床：细胞与基因治疗的临床试验及转化
+2. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba25b81e44aa91d44655885ca2bf&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+3. Nat Commun：DUSP4是让抗癌T细胞不“衰竭”的关键蛋白，增强CAR-T细胞对抗结直肠癌- 癌症研究专区 - 生物谷
+   - 来源：Google News CN｜类型：Medical news｜分数：26
+   - 链接：https://news.google.com/rss/articles/CBMiXEFVX3lxTE5haHpsWTYzRWFselZzcEhYbTNGOWdhOExhQzJYc2VxRkpYd0lMVTZuS0lJc1dSY0ZaakdQV1hVX1FXdVFJQWdmYk1ORXpTMDA3ZWpkMkoyUDljRnR1?oc=5
+   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+4. 综述：新一代CAR-T细胞治疗乳腺癌：靶点策略、转化挑战与未来展望 - 生物通
+   - 来源：Google News CN｜类型：Medical news｜分数：26
+   - 链接：https://news.google.com/rss/articles/CBMibkFVX3lxTE5vdDRiWWtiWmJZYmd1TWhxVFhpNjFnNTFnNVpORjVUS1lJOE90UWpLdnFrbGpMbmg5cXBySFBCMlUzZV9BUWhGNXNYb0YzaFJaUVZRb1J5c1pJWnhvNlFXTGw0aHNHbVNtRGhlemRB?oc=5
+   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 5. 全球首个AI创新药三期临床试验将启动，钟南山等医学专家牵头研究
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150377c43a6bf642fa98f3eb1cf&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260622A03KGS00&c=5299750458260417961&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba24626740f2a520369441462436&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260622A03KGS00&c=5299750458260417961&mkt=en-us
    - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 6. 肿瘤/血液肿瘤研究：Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer.
    - 来源：The New England journal of medicine｜类型：RCT｜分数：102

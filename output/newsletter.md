@@ -1,60 +1,6 @@
-# 医学科学新闻推文候选草稿｜2026-11-22 11:28:15
+# 医学科学新闻推文候选草稿｜2026-11-23 11:59:32
 
-## 1. 免疫细胞治疗剂‘Immuncell-LC’，延长胶质母细胞瘤的无进展生存时间1.5倍
-
-【医学科学新闻】免疫细胞治疗剂‘Immuncell-LC’，延长胶质母细胞瘤的无进展生存时间1.5倍
-
-一、为什么重要
-Bing News CN 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Bing News CN｜Mon, 10 Oct 2016 17:00:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20161010006223%2fzh-CN&c=11278476615568585247&mkt=en-us
-
----
-
-## 2. 从“胡子月”看男性健康：临床试验如何为癌症治疗寻找新出路 ｜#科学资讯# #医学# #癌症研究#
-
-【医学科学新闻】从“胡子月”看男性健康：临床试验如何为癌症治疗寻找新出路 ｜#科学资讯# #医学# #癌症研究#
-
-一、为什么重要
-Bing News CN 发布的综合医学相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Bing News CN｜Mon, 02 Nov 2026 22:12:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150377c43a6bf642fa98f3eb1cf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1096362972_122154728&c=3111455670723994433&mkt=en-us
-
----
-
-## 3. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
+## 1. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
 
 【医学科学新闻】当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
 
@@ -77,11 +23,11 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 18 Nov 2026 19:04:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+Bing News CN｜Wed, 18 Nov 2026 19:04:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba25b81e44aa91d44655885ca2bf&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
 
 ---
 
-## 4. 从实验室到临床：细胞与基因治疗的临床试验及转化
+## 2. 从实验室到临床：细胞与基因治疗的临床试验及转化
 
 【医学科学新闻】从实验室到临床：细胞与基因治疗的临床试验及转化
 
@@ -104,7 +50,61 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150f8e34886a11543041d0571d5&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba25b81e44aa91d44655885ca2bf&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+
+---
+
+## 3. Nat Commun：DUSP4是让抗癌T细胞不“衰竭”的关键蛋白，增强CAR-T细胞对抗结直肠癌- 癌症研究专区 - 生物谷
+
+【医学科学新闻】Nat Commun：DUSP4是让抗癌T细胞不“衰竭”的关键蛋白，增强CAR-T细胞对抗结直肠癌- 癌症研究专区 - 生物谷
+
+一、为什么重要
+Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Google News CN｜Tue, 17 Nov 2026 07:48:00 GMT｜https://news.google.com/rss/articles/CBMiXEFVX3lxTE5haHpsWTYzRWFselZzcEhYbTNGOWdhOExhQzJYc2VxRkpYd0lMVTZuS0lJc1dSY0ZaakdQV1hVX1FXdVFJQWdmYk1ORXpTMDA3ZWpkMkoyUDljRnR1?oc=5
+
+---
+
+## 4. 综述：新一代CAR-T细胞治疗乳腺癌：靶点策略、转化挑战与未来展望 - 生物通
+
+【医学科学新闻】综述：新一代CAR-T细胞治疗乳腺癌：靶点策略、转化挑战与未来展望 - 生物通
+
+一、为什么重要
+Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Google News CN｜Thu, 19 Nov 2026 03:40:29 GMT｜https://news.google.com/rss/articles/CBMibkFVX3lxTE5vdDRiWWtiWmJZYmd1TWhxVFhpNjFnNTFnNVpORjVUS1lJOE90UWpLdnFrbGpMbmg5cXBySFBCMlUzZV9BUWhGNXNYb0YzaFJaUVZRb1J5c1pJWnhvNlFXTGw0aHNHbVNtRGhlemRB?oc=5
 
 ---
 
@@ -131,7 +131,7 @@ Bing News CN 发布的综合医学相关Medical news，值得关注其研究设�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Sun, 21 Jun 2026 23:02:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b026150377c43a6bf642fa98f3eb1cf&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260622A03KGS00&c=5299750458260417961&mkt=en-us
+Bing News CN｜Sun, 21 Jun 2026 23:02:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03ba24626740f2a520369441462436&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260622A03KGS00&c=5299750458260417961&mkt=en-us
 
 ---
 
