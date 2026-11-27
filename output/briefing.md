@@ -1,4 +1,4 @@
-# 全医学科学新闻雷达｜2026-11-26 13:27:00
+# 全医学科学新闻雷达｜2026-11-27 13:20:12
 
 - 今日新闻：20 条
 - 中文来源：5 条
@@ -8,38 +8,38 @@
 
 > RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 ## 今日 20 条
-1. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
+1. 一份国会报告，美国再次盯上中国创新药
+   - 来源：Bing News CN｜类型：Medical news｜分数：27
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d80c14bfa97854ba96efe3303&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A076P000&c=8053899342140319222&mkt=en-us
+   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+2. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-2. 从实验室到临床：细胞与基因治疗的临床试验及转化
+3. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-3. 靶向CD44和CD133的双特异性CAR-T细胞局部给药治疗复发性高级别胶质瘤：首次人体研究者发起的临床试验 - 生物通
+4. 《柳叶刀》主编：AI辅助写论文，有两件事绝不能妥协 - 科学网
    - 来源：Google News CN｜类型：Medical news｜分数：26
-   - 链接：https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWlEyODNydk9xMlBVdGFqMXFrMDhQMTk4dVlDVGZBaEY3bGxLNkxyQjVxdHI1clJKYXdES1lyT00xenRoUW5NX1FfUzczcjE4ZWRyYU92YnNLeVFUSzJId3REWGVReDBwMENsWjNn?oc=5
-   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 中国博后一作兼通讯Nature：建立人类T细胞体内全基因组CRISPR筛选平台，发现增强实体瘤T细胞治疗的新靶点
-   - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E7%25A7%2591%25E5%25AD%25A6%2f%25E7%2594%259F%25E7%2589%25A9%25E5%25AD%25A6%2f%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%259A%25E5%2590%258E%25E4%25B8%2580%25E4%25BD%259C%25E5%2585%25BC%25E9%2580%259A%25E8%25AE%25AFnature-%25E5%25BB%25BA%25E7%25AB%258B%25E4%25BA%25BA%25E7%25B1%25BBt%25E7%25BB%2586%25E8%2583%259E%25E4%25BD%2593%25E5%2586%2585%25E5%2585%25A8%25E5%259F%25BA%25E5%259B%25A0%25E7%25BB%2584crispr%25E7%25AD%259B%25E9%2580%2589%25E5%25B9%25B3%25E5%258F%25B0-%25E5%258F%2591%25E7%258E%25B0%25E5%25A2%259E%25E5%25BC%25BA%25E5%25AE%259E%25E4%25BD%2593%25E7%2598%25A4t%25E7%25BB%2586%25E8%2583%259E%25E6%25B2%25BB%25E7%2596%2597%25E7%259A%2584%25E6%2596%25B0%25E9%259D%25B6%25E7%2582%25B9%2far-AA2ag8wJ&c=5873740345018216308&mkt=en-us
-   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-5. 钟南山院士：医疗健康领域必须有专业AI 医学容不得半点差不多 - 驱动之家
-   - 来源：Google News CN｜类型：Medical news｜分数：26
-   - 链接：https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JTWJVZ3Fvb0J1WlpQRkpWTEdtRkZMU1JwRm1MbDJnWWd1OENfNEd5N0pnZl9fdFoxZERyRzFIMnVrNzJpQkUwQ1E5TmRLNVIyRURBd0ZWWW8?oc=5
+   - 链接：https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDFQYXhPVXNjVl9JXzhGUmUxeXJ5MklCa0N4Mk52SldFNERJRVBDNkE3SGtSWjI3Mk9CcDZYd1RyMExGa2Z4a2NpdmVyOFJCSmMwdjRXaDVTZTFDd2ZIZlp3QVF6VU5QLXJ3UzNDSU9NTmctam9BQU1KV09PM2JGM29B?oc=5
    - 简述：Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-6. 肿瘤/血液肿瘤研究：Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.
+5. 肿瘤负荷降低！罗马尼亚淋巴瘤患者在上海接受CAR-T治疗后顺利出院 - 上观新闻
+   - 来源：Google News CN｜类型：Medical news｜分数：26
+   - 链接：https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlcVNRNkM4UmM2eXdNbUlsaGg2X2lYM1RIM1ZBQ3NoX2dpZ2ZCWHE4MTQtX1lMQ3Rhc3F6Y1JxZjRxUFFfUHduSHMxVW5HV1RRdXFVWC01Mk5rZVFDY2c?oc=5
+   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+6. 肿瘤/血液肿瘤研究：Rafutrombopag for chemotherapy-induced thrombocytopenia in patients with solid tumours: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
+   - 来源：The Lancet. Oncology｜类型：RCT｜分数：102
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43098165/
+   - 简述：The Lancet. Oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
+7. 肿瘤/血液肿瘤研究：Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.
    - 来源：The Lancet. Oncology｜类型：Phase 3 trial｜分数：100
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43085380/
    - 简述：The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
-7. 肿瘤/血液肿瘤研究：Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1-Negative Advanced NSCLC.
+8. 肿瘤/血液肿瘤研究：Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1-Negative Advanced NSCLC.
    - 来源：The New England journal of medicine｜类型：RCT｜分数：96
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42929694/
    - 简述：The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-8. 重症医学/急危重症研究：Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial.
-   - 来源：The Lancet. Respiratory medicine｜类型：RCT｜分数：96
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43078115/
-   - 简述：The Lancet. Respiratory medicine 发布的重症医学/急危重症相关RCT，值得关注其研究设计、核心发现和转化边界。
 9. 心血管研究：Eplontersen for Transthyretin Amyloid Cardiomyopathy.
    - 来源：The New England journal of medicine｜类型：RCT｜分数：91
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42663301/
@@ -56,35 +56,35 @@
    - 来源：JAMA surgery｜类型：RCT｜分数：86
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43084330/
    - 简述：JAMA surgery 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
-13. 重症医学/急危重症研究：Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial.
-   - 来源：JAMA｜类型：RCT｜分数：86
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43076208/
-   - 简述：JAMA 发布的重症医学/急危重症相关RCT，值得关注其研究设计、核心发现和转化边界。
-14. 公共卫生/流行病学研究：Apraglutide plus ruxolitinib in steroid-refractory gastrointestinal acute graft-versus-host disease: the STARGAZE study.
-   - 来源：Blood｜类型：RCT｜分数：82
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43077366/
-   - 简述：Blood 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
-15. 心血管研究：Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.
+13. 免疫/炎症研究：Association of BMI with type 2 biomarkers, asthma burden, and severe asthma attack risk: an analysis of control groups of the ORACLE2 patient-level meta-analysis.
+   - 来源：The Lancet. Respiratory medicine｜类型：RCT｜分数：80
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43098163/
+   - 简述：The Lancet. Respiratory medicine 发布的免疫/炎症相关RCT，值得关注其研究设计、核心发现和转化边界。
+14. 心血管研究：Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.
    - 来源：The New England journal of medicine｜类型：RCT｜分数：80
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43084787/
    - 简述：The New England journal of medicine 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-16. 心血管研究：Computed Tomography Imaging Markers Associated With Prognosis at 10 Years: A Post Hoc Analysis of the SCOT-HEART Randomized Clinical Trial.
+15. 心血管研究：Computed Tomography Imaging Markers Associated With Prognosis at 10 Years: A Post Hoc Analysis of the SCOT-HEART Randomized Clinical Trial.
    - 来源：JAMA cardiology｜类型：RCT｜分数：80
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43084315/
    - 简述：JAMA cardiology 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-17. 肿瘤/血液肿瘤研究：Chlorophyllin for Toxic Effect Prevention During Total Neoadjuvant Therapy in Rectal Cancer: A Randomized Clinical Trial.
+16. 肿瘤/血液肿瘤研究：Chlorophyllin for Toxic Effect Prevention During Total Neoadjuvant Therapy in Rectal Cancer: A Randomized Clinical Trial.
    - 来源：JAMA oncology｜类型：RCT｜分数：80
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43084277/
    - 简述：JAMA oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-18. 重症医学/急危重症研究：Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.
+17. 重症医学/急危重症研究：Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.
    - 来源：JAMA｜类型：RCT｜分数：80
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43082011/
    - 简述：JAMA 发布的重症医学/急危重症相关RCT，值得关注其研究设计、核心发现和转化边界。
-19. 感染/疫苗研究：Rituximab vs Azathioprine for Eosinophilic Granulomatosis With Polyangiitis Maintenance Therapy: A Randomized Clinical Trial.
-   - 来源：JAMA｜类型：RCT｜分数：80
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42911562/
-   - 简述：JAMA 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
-20. 心血管研究：Antithrombotic Therapy After Coronary Artery Bypass Grafting.
+18. 心血管研究：Antithrombotic Therapy After Coronary Artery Bypass Grafting.
    - 来源：JAMA cardiology｜类型：RCT｜分数：78
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43084322/
    - 简述：JAMA cardiology 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+19. 免疫/炎症研究：Multi-biomarker risk score for idiopathic pulmonary fibrosis based on serum proteins by the Prognostic Lung Fibrosis Consortium (PROLIFIC): a risk score development and validation study.
+   - 来源：The Lancet. Respiratory medicine｜类型：Clinical trial｜分数：74
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43098160/
+   - 简述：The Lancet. Respiratory medicine 发布的免疫/炎症相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+20. 综合医学研究：A Multicenter Randomized Open-Label Trial of On-Demand Direct Oral Anticoagulant Cessation in Colonoscopic Polypectomy (The MADOWAZU Trial).
+   - 来源：Gastroenterology｜类型：RCT｜分数：74
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43085471/
+   - 简述：Gastroenterology 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。

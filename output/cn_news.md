@@ -1,27 +1,27 @@
 # 中文医学科学新闻
 
-1. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
+1. 一份国会报告，美国再次盯上中国创新药
+   - 来源：Bing News CN
+   - 时间：Thu, 26 Nov 2026 13:05:00 GMT
+   - 摘要：这条内容聚焦综合医学。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：11月23日，美国众议院美中战略竞争特别委员会发布《Prescription America：How To Protect Americans from a Dangerous Dependence on China for Their Medicines（美国处方：如何保护美国民众免受对中国药品的危险依赖）》调查报告，核心观点为保护美国生物技术的领导地位和生态，全力限制中国创新药。就在五天前，美 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d80c14bfa97854ba96efe3303&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A076P000&c=8053899342140319222&mkt=en-us
+2. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
    - 来源：Bing News CN
    - 时间：Wed, 18 Nov 2026 19:04:00 GMT
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：在癌症治疗领域，嵌合抗原受体T细胞（CAR-T）疗法常被称为“活体药物”。医生提取患者自身的免疫细胞，通过基因工程改造，让它们具备精准识别并杀伤癌细胞的能力。然而，这种疗法在面对实体瘤时却屡屡碰壁：肿瘤周围那层厚厚的“保护壳”，即肿瘤微环境（Tumor Microenvironment, TME），不仅阻挡了T细胞进入，还会让闯入的细胞迅速“精疲力竭”。 给免疫细胞装上“遥控开关” 为了打破这一僵 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
-2. 从实验室到临床：细胞与基因治疗的临床试验及转化
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+3. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN
    - 时间：Wed, 11 Dec 2024 06:18:00 GMT
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：我们正处在医学变革的时代，基因与细胞治疗的巨大潜力，即将彻底改变一系列疾病的治疗。近年来，细胞与基因治疗领域所取得的进展令人瞩目，其中开创性的一个例子就是CAR-T细胞疗法。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
-3. 靶向CD44和CD133的双特异性CAR-T细胞局部给药治疗复发性高级别胶质瘤：首次人体研究者发起的临床试验 - 生物通
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+4. 《柳叶刀》主编：AI辅助写论文，有两件事绝不能妥协 - 科学网
    - 来源：Google News CN
-   - 时间：Tue, 24 Nov 2026 21:53:25 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWlEyODNydk9xMlBVdGFqMXFrMDhQMTk4dVlDVGZBaEY3bGxLNkxyQjVxdHI1clJKYXdES1lyT00xenRoUW5NX1FfUzczcjE4ZWRyYU92YnNLeVFUSzJId3REWGVReDBwMENsWjNn?oc=5" target="_blank">靶向CD44和CD133的双特异性CAR-T细胞局部给药治疗复发性高级别胶质瘤：首次人体研究者发起的临床试验</a>&nbsp;&nbsp;<font color="#6f6f6f">生物通</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWlEyODNydk9xMlBVdGFqMXFrMDhQMTk4dVlDVGZBaEY3bGxLNkxyQjVxdHI1clJKYXdES1lyT00xenRoUW5NX1FfUzczcjE4ZWRyYU92YnNLeVFUSzJId3REWGVReDBwMENsWjNn?oc=5
-4. 中国博后一作兼通讯Nature：建立人类T细胞体内全基因组CRISPR筛选平台，发现增强实体瘤T细胞治疗的新靶点
-   - 来源：Bing News CN
-   - 时间：Sun, 16 Aug 2026 21:23:00 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：对于白血病和淋巴瘤等血液类癌症患者，CAR-T 细胞疗法可能挽救他们生命。该疗法首先提取患者自身的 T 细胞，在实验室中进行基因工程工程改造，使其更有效地识别并攻击癌细胞，然后进行扩 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b07c32594bb40c991c22587836c46cd&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E7%25A7%2591%25E5%25AD%25A6%2f%25E7%2594%259F%25E7%2589%25A9%25E5%25AD%25A6%2f%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%259A%25E5%2590%258E%25E4%25B8%2580%25E4%25BD%259C%25E5%2585%25BC%25E9%2580%259A%25E8%25AE%25AFnature-%25E5%25BB%25BA%25E7%25AB%258B%25E4%25BA%25BA%25E7%25B1%25BBt%25E7%25BB%2586%25E8%2583%259E%25E4%25BD%2593%25E5%2586%2585%25E5%2585%25A8%25E5%259F%25BA%25E5%259B%25A0%25E7%25BB%2584crispr%25E7%25AD%259B%25E9%2580%2589%25E5%25B9%25B3%25E5%258F%25B0-%25E5%258F%2591%25E7%258E%25B0%25E5%25A2%259E%25E5%25BC%25BA%25E5%25AE%259E%25E4%25BD%2593%25E7%2598%25A4t%25E7%25BB%2586%25E8%2583%259E%25E6%25B2%25BB%25E7%2596%2597%25E7%259A%2584%25E6%2596%25B0%25E9%259D%25B6%25E7%2582%25B9%2far-AA2ag8wJ&c=5873740345018216308&mkt=en-us
-5. 钟南山院士：医疗健康领域必须有专业AI 医学容不得半点差不多 - 驱动之家
+   - 时间：Tue, 24 Nov 2026 11:29:00 GMT
+   - 摘要：这条内容聚焦综合医学。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDFQYXhPVXNjVl9JXzhGUmUxeXJ5MklCa0N4Mk52SldFNERJRVBDNkE3SGtSWjI3Mk9CcDZYd1RyMExGa2Z4a2NpdmVyOFJCSmMwdjRXaDVTZTFDd2ZIZlp3QVF6VU5QLXJ3UzNDSU9NTmctam9BQU1KV09PM2JGM29B?oc=5" target="_blank">《柳叶刀》主编：AI辅助写论文，有两件事绝不能妥协</a>&nbsp;&nbsp;<font color="#6f6f6f">科学网</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDFQYXhPVXNjVl9JXzhGUmUxeXJ5MklCa0N4Mk52SldFNERJRVBDNkE3SGtSWjI3Mk9CcDZYd1RyMExGa2Z4a2NpdmVyOFJCSmMwdjRXaDVTZTFDd2ZIZlp3QVF6VU5QLXJ3UzNDSU9NTmctam9BQU1KV09PM2JGM29B?oc=5
+5. 肿瘤负荷降低！罗马尼亚淋巴瘤患者在上海接受CAR-T治疗后顺利出院 - 上观新闻
    - 来源：Google News CN
-   - 时间：Mon, 23 Nov 2026 06:18:00 GMT
-   - 摘要：这条内容聚焦综合医学。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JTWJVZ3Fvb0J1WlpQRkpWTEdtRkZMU1JwRm1MbDJnWWd1OENfNEd5N0pnZl9fdFoxZERyRzFIMnVrNzJpQkUwQ1E5TmRLNVIyRURBd0ZWWW8?oc=5" target="_blank">钟南山院士：医疗健康领域必须有专业AI 医学容不得半点差不多</a>&nbsp;&nbsp;<font color="#6f6f6f">驱动之家</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JTWJVZ3Fvb0J1WlpQRkpWTEdtRkZMU1JwRm1MbDJnWWd1OENfNEd5N0pnZl9fdFoxZERyRzFIMnVrNzJpQkUwQ1E5TmRLNVIyRURBd0ZWWW8?oc=5
+   - 时间：Thu, 26 Nov 2026 08:35:00 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlcVNRNkM4UmM2eXdNbUlsaGg2X2lYM1RIM1ZBQ3NoX2dpZ2ZCWHE4MTQtX1lMQ3Rhc3F6Y1JxZjRxUFFfUHduSHMxVW5HV1RRdXFVWC01Mk5rZVFDY2c?oc=5" target="_blank">肿瘤负荷降低！罗马尼亚淋巴瘤患者在上海接受CAR-T治疗后顺利出院</a>&nbsp;&nbsp;<font color="#6f6f6f">上观新闻</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlcVNRNkM4UmM2eXdNbUlsaGg2X2lYM1RIM1ZBQ3NoX2dpZ2ZCWHE4MTQtX1lMQ3Rhc3F6Y1JxZjRxUFFfUHduSHMxVW5HV1RRdXFVWC01Mk5rZVFDY2c?oc=5
