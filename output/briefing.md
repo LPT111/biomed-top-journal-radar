@@ -1,32 +1,32 @@
-# 全医学科学新闻雷达｜2026-11-27 13:20:12
+# 全医学科学新闻雷达｜2026-11-28 12:56:41
 
 - 今日新闻：20 条
 - 中文来源：5 条
 - 国际来源：15 条
 - 顶刊论文：14 条
-- RCT/临床试验：15 条
+- RCT/临床试验：16 条
 
 > RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 ## 今日 20 条
-1. 一份国会报告，美国再次盯上中国创新药
-   - 来源：Bing News CN｜类型：Medical news｜分数：27
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d80c14bfa97854ba96efe3303&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261127A076P000&c=8053899342140319222&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-2. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
-   - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
-   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-3. 从实验室到临床：细胞与基因治疗的临床试验及转化
-   - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09130d95724d26a2b7409268143354&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
-   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 《柳叶刀》主编：AI辅助写论文，有两件事绝不能妥协 - 科学网
+1. 免疫细胞治疗剂‘Immuncell-LC’，延长胶质母细胞瘤的无进展生存时间1.5倍
+   - 来源：Bing News CN｜类型：RCT｜分数：51
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a5f0acbfd46dca93a9d14dd716ab6&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20161010006223%2fzh-CN&c=11278476615568585247&mkt=en-us
+   - 简述：Bing News CN 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+2. 对话三位科学家——AI制药，突破还是泡沫？ - 新华网客户端
    - 来源：Google News CN｜类型：Medical news｜分数：26
-   - 链接：https://news.google.com/rss/articles/CBMiggFBVV95cUxOTDFQYXhPVXNjVl9JXzhGUmUxeXJ5MklCa0N4Mk52SldFNERJRVBDNkE3SGtSWjI3Mk9CcDZYd1RyMExGa2Z4a2NpdmVyOFJCSmMwdjRXaDVTZTFDd2ZIZlp3QVF6VU5QLXJ3UzNDSU9NTmctam9BQU1KV09PM2JGM29B?oc=5
+   - 链接：https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmthbnRSX2x6OGFEWUpBRWd0OFFCaFRFUW5EeFFkZmZuaGNtU3NVcGdjT2hrRlFCdDF4NTh2QXZFMFNvR0twWVpoSzhrMVVBVmZJUDJLeTNvdGlLa1lzbm5fYUF6d0hqZXpwTlZSY19DbG1zMUtsUUMzeUQwcXk4QmQ0MlNCOXhrNkJYUVM3Wk51emp6MUt0TWhB?oc=5
    - 简述：Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-5. 肿瘤负荷降低！罗马尼亚淋巴瘤患者在上海接受CAR-T治疗后顺利出院 - 上观新闻
+3. 当免疫细胞学会“听指挥”：利用辐射开关精准打击肿瘤的尝试 ｜#科学资讯# #医学# #CAR-T疗法#
+   - 来源：Bing News CN｜类型：Medical news｜分数：26
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a5f0acbfd46dca93a9d14dd716ab6&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+4. 从实验室到临床：细胞与基因治疗的临床试验及转化
+   - 来源：Bing News CN｜类型：Medical news｜分数：26
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a5f0acbfd46dca93a9d14dd716ab6&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+5. 靶向CD44和CD133的双特异性CAR-T细胞局部给药治疗复发性高级别胶质瘤：首次人体研究者发起的临床试验 - 生物通
    - 来源：Google News CN｜类型：Medical news｜分数：26
-   - 链接：https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlcVNRNkM4UmM2eXdNbUlsaGg2X2lYM1RIM1ZBQ3NoX2dpZ2ZCWHE4MTQtX1lMQ3Rhc3F6Y1JxZjRxUFFfUHduSHMxVW5HV1RRdXFVWC01Mk5rZVFDY2c?oc=5
+   - 链接：https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWlEyODNydk9xMlBVdGFqMXFrMDhQMTk4dVlDVGZBaEY3bGxLNkxyQjVxdHI1clJKYXdES1lyT00xenRoUW5NX1FfUzczcjE4ZWRyYU92YnNLeVFUSzJId3REWGVReDBwMENsWjNn?oc=5
    - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 6. 肿瘤/血液肿瘤研究：Rafutrombopag for chemotherapy-induced thrombocytopenia in patients with solid tumours: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
    - 来源：The Lancet. Oncology｜类型：RCT｜分数：102
