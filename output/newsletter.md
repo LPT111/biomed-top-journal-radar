@@ -1,11 +1,11 @@
-# 医学科学新闻推文候选草稿｜2026-11-29 11:55:37
+# 医学科学新闻推文候选草稿｜2026-11-30 12:29:34
 
-## 1. 对话三位科学家——AI制药，突破还是泡沫？ - 新华网客户端
+## 1. 英矽智能AI驱动新药开发，IIa期临床试验取得积极进展 | 最前线
 
-【医学科学新闻】对话三位科学家——AI制药，突破还是泡沫？ - 新华网客户端
+【医学科学新闻】英矽智能AI驱动新药开发，IIa期临床试验取得积极进展 | 最前线
 
 一、为什么重要
-Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
 围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
@@ -23,7 +23,7 @@ Google News CN 发布的综合医学相关Medical news，值得关注其研究�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Google News CN｜Wed, 25 Nov 2026 00:27:32 GMT｜https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmthbnRSX2x6OGFEWUpBRWd0OFFCaFRFUW5EeFFkZmZuaGNtU3NVcGdjT2hrRlFCdDF4NTh2QXZFMFNvR0twWVpoSzhrMVVBVmZJUDJLeTNvdGlLa1lzbm5fYUF6d0hqZXpwTlZSY19DbG1zMUtsUUMzeUQwcXk4QmQ0MlNCOXhrNkJYUVM3Wk51emp6MUt0TWhB?oc=5
+Bing News CN｜Wed, 18 Sep 2024 17:00:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cfbae1a524307833173e9c8d31a67&url=https%3a%2f%2fwww.36kr.com%2fp%2f2956420971755648&c=1064439207480232078&mkt=en-us
 
 ---
 
@@ -50,7 +50,7 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 18 Nov 2026 19:04:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ba23afc6446f280399ef0a56c95fa&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
+Bing News CN｜Wed, 18 Nov 2026 19:04:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cfbafb32f40eca516c4bba48d4463&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103406773_122154728&c=7306368610068898482&mkt=en-us
 
 ---
 
@@ -77,19 +77,19 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ba23afc6446f280399ef0a56c95fa&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cfbafb32f40eca516c4bba48d4463&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
 
 ---
 
-## 4. 中国博后一作兼通讯Nature：建立人类T细胞体内全基因组CRISPR筛选平台，发现增强实体瘤T细胞治疗的新靶点
+## 4. AI制药，突破还是泡沫 - 封面新闻
 
-【医学科学新闻】中国博后一作兼通讯Nature：建立人类T细胞体内全基因组CRISPR筛选平台，发现增强实体瘤T细胞治疗的新靶点
+【医学科学新闻】AI制药，突破还是泡沫 - 封面新闻
 
 一、为什么重要
-Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -104,19 +104,19 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Sun, 16 Aug 2026 21:23:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ba23afc6446f280399ef0a56c95fa&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E7%25A7%2591%25E5%25AD%25A6%2f%25E7%2594%259F%25E7%2589%25A9%25E5%25AD%25A6%2f%25E4%25B8%25AD%25E5%259B%25BD%25E5%258D%259A%25E5%2590%258E%25E4%25B8%2580%25E4%25BD%259C%25E5%2585%25BC%25E9%2580%259A%25E8%25AE%25AFnature-%25E5%25BB%25BA%25E7%25AB%258B%25E4%25BA%25BA%25E7%25B1%25BBt%25E7%25BB%2586%25E8%2583%259E%25E4%25BD%2593%25E5%2586%2585%25E5%2585%25A8%25E5%259F%25BA%25E5%259B%25A0%25E7%25BB%2584crispr%25E7%25AD%259B%25E9%2580%2589%25E5%25B9%25B3%25E5%258F%25B0-%25E5%258F%2591%25E7%258E%25B0%25E5%25A2%259E%25E5%25BC%25BA%25E5%25AE%259E%25E4%25BD%2593%25E7%2598%25A4t%25E7%25BB%2586%25E8%2583%259E%25E6%25B2%25BB%25E7%2596%2597%25E7%259A%2584%25E6%2596%25B0%25E9%259D%25B6%25E7%2582%25B9%2far-AA2ag8wJ&c=5873740345018216308&mkt=en-us
+Google News CN｜Tue, 24 Nov 2026 14:21:00 GMT｜https://news.google.com/rss/articles/CBMid0FVX3lxTE5pMm84NEcxNTdyVFgtcW9LbDlVb1U3bEVZc2huV0V4VVYxV1E5UGFUQ3FySFVMMlRZVWNfUzhsQURtYW5mU0R3V0dGOXJjbWZyUmozeElicHo0QV9OeFZ2SHBjVXdsSzlpTWVfLVhqUV9FTzJuWWVR?oc=5
 
 ---
 
-## 5. 三维微流控肿瘤球体模型揭示免疫抑制微环境对CAR-T细胞治疗肝细胞癌的影响 - 生物通
+## 5. 单 AAV 载体介导的局部化 CRISPR-Cas12f CD47 基因编辑及其抗肿瘤免疫治疗研究 - 生物通
 
-【医学科学新闻】三维微流控肿瘤球体模型揭示免疫抑制微环境对CAR-T细胞治疗肝细胞癌的影响 - 生物通
+【医学科学新闻】单 AAV 载体介导的局部化 CRISPR-Cas12f CD47 基因编辑及其抗肿瘤免疫治疗研究 - 生物通
 
 一、为什么重要
-Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+Google News CN 发布的生物医药/细胞与基因治疗相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕生物医药/细胞与基因治疗方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -131,7 +131,7 @@ Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Google News CN｜Sat, 28 Nov 2026 23:57:21 GMT｜https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWlgyc0JmLU45WHVLcERMaFBpOV9ya2o0MUl6SmRxSnVpS2FYUVpoZ0h5WG04YmkwdVdLbHFzVUlrcVZXMm5EYm44aEFULXRJSGVNWWJabU80NlZ1aU1Lcm96ZV9aamxiZk1vdUFR?oc=5
+Google News CN｜Sun, 29 Nov 2026 11:15:00 GMT｜https://news.google.com/rss/articles/CBMibkFVX3lxTE1qbGlzcmgwZWs4eDFydk8zY3pGNC0ySXB2REwzQTZ1UDFON0pFZjRKMjBncnQ0dWY2U2pheTUyMHRvb2xKYlExd3JDeFd6cjdFSkppWmFmUXNNWXlyMGZ5eXhqbFdfS2FsZFVvSlJR?oc=5
 
 ---
 
