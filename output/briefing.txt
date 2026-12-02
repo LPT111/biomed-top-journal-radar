@@ -1,4 +1,4 @@
-【Biomed Radar】今日医学科学新闻已更新｜2026-12-01 20:10:26
+【Biomed Radar】今日医学科学新闻已更新｜2026-12-03 02:29:12
 今日 20 条：中文来源 5 条｜国际来源 15 条
 
 Bing News CN: RuntimeError(SAXParseException('not well-formed (invalid token)'))
@@ -6,99 +6,99 @@ RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 1. 从实验室到临床：细胞与基因治疗的临床试验及转化
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eb933ec8f4cfa85df7de96130a381&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10637a2a5644aebb05785a001ec14a&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
 
-2. AI制药，突破还是泡沫 - 封面新闻
-Google News CN｜Medical news｜Score 26
-Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-https://news.google.com/rss/articles/CBMid0FVX3lxTE5pMm84NEcxNTdyVFgtcW9LbDlVb1U3bEVZc2huV0V4VVYxV1E5UGFUQ3FySFVMMlRZVWNfUzhsQURtYW5mU0R3V0dGOXJjbWZyUmozeElicHo0QV9OeFZ2SHBjVXdsSzlpTWVfLVhqUV9FTzJuWWVR?oc=5
+2. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
+Bing News CN｜Medical news｜Score 26
+Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10637a2a5644aebb05785a001ec14a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06COS00&c=2610430144362531945&mkt=en-us
 
-3. 医院之外，药企开始为医疗AI“批量买单” - 动脉网
-Google News CN｜Medical news｜Score 26
-Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jQjBIbFhBT1dfUFppdnNsczRhQ2hOQnBpTHNTaEdFT05naXhuVkswSzFIdDVxSzZYVkJrYVRZZmk3cWVJTy1Z?oc=5
+3. 2026 CTIC丨GVHD预防如何为免疫治疗“腾位置”：胡炯教授解读移植与细胞治疗的协同之道
+Bing News CN｜Medical news｜Score 26
+Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10637a2a5644aebb05785a001ec14a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261201A0ES5E00&c=12395517100175311124&mkt=en-us
 
-4. 减重药GLP-1能否改善HIV患者的心血管健康？一项新的多中心临床试验即将启动 ｜#科学资讯# #医学# #GLP-1药物#
+4. 谷歌推出开放模型CellGemma：可模拟药物对人体细胞的影响，辅助筛选癌症治疗方案
+Bing News CN｜Medical news｜Score 26
+Bing News CN 发布的生物医药/细胞与基因治疗相关Medical news，值得关注其研究设计、核心发现和转化边界。
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10637a2a5644aebb05785a001ec14a&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E8%25B0%25B7%25E6%25AD%258C%25E6%258E%25A8%25E5%2587%25BA%25E5%25BC%2580%25E6%2594%25BE%25E6%25A8%25A1%25E5%259E%258Bcellgemma-%25E5%258F%25AF%25E6%25A8%25A1%25E6%258B%259F%25E8%258D%25AF%25E7%2589%25A9%25E5%25AF%25B9%25E4%25BA%25BA%25E4%25BD%2593%25E7%25BB%2586%25E8%2583%259E%25E7%259A%2584%25E5%25BD%25B1%25E5%2593%258D-%25E8%25BE%2585%25E5%258A%25A9%25E7%25AD%259B%25E9%2580%2589%25E7%2599%258C%25E7%2597%2587%25E6%25B2%25BB%25E7%2596%2597%25E6%2596%25B9%25E6%25A1%2588%2far-AA2iDJ2R&c=332820810794931186&mkt=en-us
+
+5. 减重药GLP-1能否改善HIV患者的心血管健康？一项新的多中心临床试验即将启动 ｜#科学资讯# #医学# #GLP-1药物#
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的代谢/肥胖/糖尿病相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eb9324f054c41b6c230c7cf4a3583&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108709304_122154728&c=13988095191752022523&mkt=en-us
-
-5. 我国已有10款CAR-T药物上市，听觉视觉局部微量基因治疗展现显著有效性 - 上观新闻
-Google News CN｜Medical news｜Score 26
-Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE90d3l6eXptMkV3anZsZ2VXYU5xR21OVnJuS2dDRnl6cUU5Mjg1WEhrUjV4ZlJPQUNGeG5Pc3YzM1NsZnlsbFZrNnZRTVpEdW02aEx3SnotWUxjcjkwLXc?oc=5
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b106379e951498cb7b8088f07251905&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108709304_122154728&c=13988095191752022523&mkt=en-us
 
 6. 神经科学/神经疾病研究：Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.
 The Lancet. Neurology｜RCT｜Score 96
 The Lancet. Neurology 发布的神经科学/神经疾病相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43051186/
 
-7. 代谢/肥胖/糖尿病研究：Efficacy and safety of oral orforglipron in Japanese participants with obesity disease (ATTAIN-J): a double-blind, randomised, placebo-controlled, parallel-group, phase 3 trial.
-The lancet. Diabetes & endocrinology｜RCT｜Score 96
-The lancet. Diabetes & endocrinology 发布的代谢/肥胖/糖尿病相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42962687/
-
-8. 肿瘤/血液肿瘤研究：Activity and safety of first-line pumitamig plus nab-paclitaxel in triple-negative breast cancer: a single-arm, phase 1b/2 trial.
-The Lancet. Oncology｜Phase 2 trial｜Score 92
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42987884/
-
-9. 神经科学/神经疾病研究：Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial.
+7. 神经科学/神经疾病研究：Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial.
 The Lancet. Neurology｜RCT｜Score 88
 The Lancet. Neurology 发布的神经科学/神经疾病相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43051187/
 
-10. 肿瘤/血液肿瘤研究：Talazoparib plus enzalutamide versus placebo plus enzalutamide in metastatic androgen pathway modulator-resistant (castration-resistant) prostate cancer (TALAPRO-2): a biomarker analysis of circulating tumour DNA and cells for prognosis and molecular profiling.
-The Lancet. Oncology｜RCT｜Score 88
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42950862/
+8. 综合医学研究：Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation.
+Cell metabolism｜RCT｜Score 80
+Cell metabolism 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43051149/
 
-11. 肿瘤/血液肿瘤研究：Pazopanib alternating with bevacizumab in patients with metastatic clear-cell renal cell carcinoma naive to treatment: a multicentre, single-arm, phase 1/2 trial.
-The Lancet. Oncology｜RCT｜Score 88
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42945979/
-
-12. 肿瘤/血液肿瘤研究：Risovalisib for PIK3CA-mutated recurrent or persistent ovarian clear cell carcinoma: a single-arm, multicentre, phase 2 trial.
-The Lancet. Oncology｜Phase 2 trial｜Score 84
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43008753/
-
-13. 代谢/肥胖/糖尿病研究：A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Acmopatide (CT-868), a Fully Biased GLP-1/GIP Receptor Agonist, in Adults With Type 1 Diabetes and Overweight or Obesity.
-Diabetes care｜RCT｜Score 82
-Diabetes care 发布的代谢/肥胖/糖尿病相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42949535/
-
-14. 肿瘤/血液肿瘤研究：Neoadjuvant nivolumab plus ipilimumab in surgically resectable hepatocellular carcinoma (PRIME-HCC): a prospective, phase 1b, single-arm trial and translational analyses.
+9. 肿瘤/血液肿瘤研究：Neoadjuvant nivolumab plus ipilimumab in surgically resectable hepatocellular carcinoma (PRIME-HCC): a prospective, phase 1b, single-arm trial and translational analyses.
 The Lancet. Oncology｜Clinical trial｜Score 76
 The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43044626/
 
-15. 肿瘤/血液肿瘤研究：Survival in patients with renal cell carcinoma and brain metastases: an update of the Renal Graded Prognostic Assessment.
-The Lancet. Oncology｜Clinical trial｜Score 76
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42982062/
-
-16. 肿瘤/血液肿瘤研究：[Articles] Izalontamab brengitecan for HR+/HER2– breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial
+10. 肿瘤/血液肿瘤研究：[Articles] Izalontamab brengitecan for HR+/HER2– breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial
 The Lancet｜Phase 3 trial｜Score 69
 The Lancet 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
 https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02096-9/fulltext?rss=yes
 
-17. 肿瘤/血液肿瘤研究：Association of germline HLA variation with risk and survival of pancreatic ductal adenocarcinoma and interaction with KRAS: a multi-cohort evaluation and meta-analysis of several cohorts.
+11. 肿瘤/血液肿瘤研究：Association of germline HLA variation with risk and survival of pancreatic ductal adenocarcinoma and interaction with KRAS: a multi-cohort evaluation and meta-analysis of several cohorts.
 The Lancet. Oncology｜Clinical trial｜Score 68
 The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43112852/
 
-18. 肿瘤/血液肿瘤研究：Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus.
+12. 肿瘤/血液肿瘤研究：Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus.
 The Lancet. Oncology｜RCT｜Score 67
 The Lancet. Oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43112873/
 
-19. 肿瘤/血液肿瘤研究：Dual-Targeted Agent Improves Advanced BTC Survival.
-Cancer discovery｜Phase 3 trial｜Score 64
-Cancer discovery 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42945191/
-
-20. 肿瘤/血液肿瘤研究：[Correspondence] The PSMAddition trial in metastatic prostate cancer
+13. 肿瘤/血液肿瘤研究：[Correspondence] The PSMAddition trial in metastatic prostate cancer
 The Lancet｜Phase 3 trial｜Score 63
 The Lancet 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
 https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02003-9/fulltext?rss=yes
+
+14. 肿瘤/血液肿瘤研究：A TNF-producing neutrophil subset drives age-dependent hepatotoxicity in mice.
+Nature immunology｜Translational research｜Score 62
+Nature immunology 发布的肿瘤/血液肿瘤相关Translational research，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43073393/
+
+15. 肿瘤/血液肿瘤研究：Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial
+Nature Medicine｜RCT｜Score 62
+Nature Medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://www.nature.com/articles/s41591-026-04797-6
+
+16. 代谢/肥胖/糖尿病研究：[Articles] Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2–3 fibrosis: a phase 2b, randomised, placebo-controlled study
+The Lancet｜RCT｜Score 62
+The Lancet 发布的代谢/肥胖/糖尿病相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02043-X/fulltext?rss=yes
+
+17. 综合医学研究：[Comment] Left main coronary artery disease: PCI or CABG for revascularisation strategy
+The Lancet｜RCT｜Score 62
+The Lancet 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02200-2/fulltext?rss=yes
+
+18. 心血管研究：Trial Eligibility Associates With Survival but Not Other Treatment Responses in Pulmonary Arterial Hypertension.
+Circulation｜RCT｜Score 61
+Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43117741/
+
+19. 肿瘤/血液肿瘤研究：New Author Guidelines on Disclosure of Adverse Events and Use of Subjective or Judgmental Terminology for Oncology Clinical Trials: A Collaboration Between Major Journals.
+JAMA oncology｜Clinical trial｜Score 60
+JAMA oncology 发布的肿瘤/血液肿瘤相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43123142/
+
+20. 感染/疫苗研究：Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.
+JAMA｜Guideline｜Score 60
+JAMA 发布的感染/疫苗相关Guideline，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43117133/
