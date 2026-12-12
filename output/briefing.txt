@@ -1,11 +1,11 @@
-【Biomed Radar】今日医学科学新闻已更新｜2026-12-11 20:18:51
+【Biomed Radar】今日医学科学新闻已更新｜2026-12-12 20:27:43
 今日 20 条：中文来源 5 条｜国际来源 15 条
 
 RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 1. 从实验室到临床：细胞与基因治疗的临床试验及转化
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bea2c25be4f3fa690a1b3626ebe88&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d3dc038ce497b89145900867edbc5&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
 
 2. 科学家研发新型CAR-T疗法，让免疫细胞“进驻”大脑治疗阿尔茨海默病 - ThePaper.cn
 Google News CN｜Medical news｜Score 26
@@ -15,62 +15,62 @@ https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vdlBsNkZVSVo3aWo3aHdETzNXbEN
 3. AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bea2cc8264822837a36cfcaebfb2e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d3dc0312b4397a36540554184052d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
 
 4. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bea2c25be4f3fa690a1b3626ebe88&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E7%2594%259F%25E7%2589%25A9%25E6%258A%2580%25E6%259C%25AF%2f%25E8%25B0%25B7%25E6%25AD%258C-deepmind-%25E5%258F%2591%25E5%25B8%2583%25E5%25BC%2580%25E6%2594%25BE%25E6%25A8%25A1%25E5%259E%258B-cellgemma-%25E6%259C%2589%25E6%259C%259B%25E7%25A0%25B4%25E8%25A7%25A3%25E7%2599%258C%25E7%25BB%2586%25E8%2583%259E%25E5%25AF%25B9-car-t-%25E7%2596%2597%25E6%25B3%2595%25E8%2580%2590%25E8%258D%25AF%25E9%259A%25BE%25E9%25A2%2598%2far-AA2iFlzc&c=3613907619022440138&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d3dc038ce497b89145900867edbc5&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fhealth%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E8%25B0%25B7%25E6%25AD%258C-deepmind-%25E5%258F%2591%25E5%25B8%2583%25E5%25BC%2580%25E6%2594%25BE%25E6%25A8%25A1%25E5%259E%258B-cellgemma-%25E6%259C%2589%25E6%259C%259B%25E7%25A0%25B4%25E8%25A7%25A3%25E7%2599%258C%25E7%25BB%2586%25E8%2583%259E%25E5%25AF%25B9-car-t-%25E7%2596%2597%25E6%25B3%2595%25E8%2580%2590%25E8%258D%25AF%25E9%259A%25BE%25E9%25A2%2598%2far-AA2iFlzc&c=12502105460765903412&mkt=en-us
 
 5. 谷歌推出开放模型CellGemma：可模拟药物对人体细胞的影响，辅助筛选癌症治疗方案
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bea2c25be4f3fa690a1b3626ebe88&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A022G300&c=6257209081860884330&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d3dc038ce497b89145900867edbc5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A022G300&c=6257209081860884330&mkt=en-us
 
-6. 肿瘤/血液肿瘤研究：Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.
-The Lancet. Oncology｜Phase 3 trial｜Score 100
-The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43160232/
-
-7. 肿瘤/血液肿瘤研究：Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.
+6. 肿瘤/血液肿瘤研究：Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.
 The New England journal of medicine｜RCT｜Score 96
 The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43111415/
 
-8. 免疫/炎症研究：Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.
+7. 免疫/炎症研究：Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.
 The New England journal of medicine｜RCT｜Score 96
 The New England journal of medicine 发布的免疫/炎症相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42911185/
 
-9. 心血管研究：Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.
+8. 心血管研究：Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.
 The New England journal of medicine｜RCT｜Score 96
 The New England journal of medicine 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42670987/
 
-10. 肿瘤/血液肿瘤研究：Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.
+9. 肿瘤/血液肿瘤研究：Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.
 The New England journal of medicine｜RCT｜Score 91
 The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42929692/
 
-11. 综合医学研究：Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.
-The New England journal of medicine｜RCT｜Score 88
-The New England journal of medicine 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43159668/
+10. 心血管研究：Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.
+JAMA｜RCT｜Score 86
+JAMA 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43170720/
+
+11. 心血管研究：Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.
+JAMA｜RCT｜Score 86
+JAMA 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43170719/
 
 12. 肿瘤/血液肿瘤研究：Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial.
 Nature cancer｜Phase 2 trial｜Score 84
 Nature cancer 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43167395/
 
-13. 肿瘤/血液肿瘤研究：IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.
+13. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.
+Nature medicine｜Phase 3 trial｜Score 78
+Nature medicine 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43172678/
+
+14. 肿瘤/血液肿瘤研究：IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.
 Nature medicine｜Phase 2 trial｜Score 78
 Nature medicine 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43167390/
-
-14. 公共卫生/流行病学研究：A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.
-Nature medicine｜RCT｜Score 78
-Nature medicine 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43161440/
 
 15. 肿瘤/血液肿瘤研究：Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.
 JAMA oncology｜RCT｜Score 72
@@ -82,22 +82,22 @@ Cell metabolism｜Phase 2 trial｜Score 70
 Cell metabolism 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43166482/
 
-17. 免疫/炎症研究：Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study.
+17. 肿瘤/血液肿瘤研究：Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.
+Cancer cell｜Clinical trial｜Score 68
+Cancer cell 发布的肿瘤/血液肿瘤相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43172212/
+
+18. 免疫/炎症研究：Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study.
 Blood｜RCT｜Score 68
 Blood 发布的免疫/炎症相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42664110/
 
-18. 肿瘤/血液肿瘤研究：1F10, a λ light chain amyloid-specific monoclonal antibody for targeted therapy for AL amyloidosis.
+19. 肿瘤/血液肿瘤研究：1F10, a λ light chain amyloid-specific monoclonal antibody for targeted therapy for AL amyloidosis.
 Blood｜Phase 3 trial｜Score 64
 Blood 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42526048/
 
-19. 肿瘤/血液肿瘤研究：Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk.
-JAMA oncology｜Original research｜Score 62
-JAMA oncology 发布的肿瘤/血液肿瘤相关Original research，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43165171/
-
-20. 肿瘤/血液肿瘤研究：Time-Dependent Breast Cancer Mortality in Invasive Lobular vs Ductal Carcinoma.
-JAMA oncology｜Original research｜Score 62
-JAMA oncology 发布的肿瘤/血液肿瘤相关Original research，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43165169/
+20. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
+Nature Medicine｜Phase 3 trial｜Score 63
+Nature Medicine 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
+https://www.nature.com/articles/s41591-026-04841-5
