@@ -55,35 +55,35 @@ DESIGN, SETTING, AND PARTICIPANTS: A multicenter, randomized, controlled, assess
    - 时间：2026-Dec-11
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature medicine，类型初步识别为Phase 3 trial。摘要信息显示：Adjuvant CDK4/6 inhibitor therapy is the standard of care for HR+, HER2-, high-risk early breast cancer, yet biomarkers predictive of treatment response remain undefined. We performed exploratory multiomic analyses of tumours from patients in the global, open-label, randomised phase 3 monarchE trial of adjuvant endocrine therapy (ET) with or without abemaciclib (median follow-up: 6.3 years). The trial met its primary endpoint of invasive disease-free survival benefit (HR 0.73, 95% CI 0.66-0.82). Among the 5,637 int... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43172678/
-10. 肿瘤/血液肿瘤研究：IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.
-   - 来源：Nature medicine
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature medicine，类型初步识别为Phase 2 trial。摘要信息显示：Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43167390/
-11. 肿瘤/血液肿瘤研究：Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.
+10. 肿瘤/血液肿瘤研究：Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.
    - 来源：JAMA oncology
    - 时间：2026-Dec-10
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Low-dose tamoxifen reduces mammographic density after 6 months of treatment, but whether the reduction persists after treatment ends is unknown.
 OBJECTIVE: To determine whether density reduction after 6 months of low-dose tamoxifen was sustained during 5 years after discontinuation and identify modifiers of durability.
 DESIGN, SETTING, AND PARTICIPANTS: This secondary analysis of the KARISMA trial, a double-blind, placebo-controlled, 6-arm, dose-determination phase 2 randomized clinical trial was conduc... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43165736/
-12. 肿瘤/血液肿瘤研究：Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.
+11. 肿瘤/血液肿瘤研究：Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.
    - 来源：Cell metabolism
    - 时间：2026-Dec-10
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cell metabolism，类型初步识别为Phase 2 trial。摘要信息显示：Hypofractionated radiotherapy (HFRT) remodels the tumor immune microenvironment (TIME), but the underlying metabolic crosstalk in microsatellite-stable (MSS) colorectal cancer (CRC) remains unclear. Here, we demonstrate that HFRT-exposed CRC cells upregulate the ketogenic enzyme HMGCS2 through the transcription factor KLF10, driving β-hydroxybutyrate (β-HB) accumulation in the TIME. This tumor-derived β-HB predominantly acts on monocyte-derived macrophages (MDMs), and this metabolic interaction dominates HFRT-induc... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43166482/
-13. 肿瘤/血液肿瘤研究：Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.
+12. 肿瘤/血液肿瘤研究：Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.
    - 来源：Cancer cell
    - 时间：2026-Dec-11
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cancer cell，类型初步识别为Clinical trial。摘要信息显示：Currently, there are no predictors of clinical outcome in brain tumors treated with oncolytic virotherapy. We analyzed surgical specimens from a window-of-opportunity trial of the oncolytic adenovirus Delta-24-RGD in malignant gliomas. Post-treatment T cell receptor diversity was positively associated with overall survival, and the abundance of spatially defined myeloid-T/NK-B/plasma immune triads was linked to both survival and TCR diversity. The triads displayed preferential perivascular distribution and exhibite... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43172212/
-14. 免疫/炎症研究：Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study.
+13. 免疫/炎症研究：Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study.
    - 来源：Blood
    - 时间：2026-Dec-10
    - 摘要：这条内容聚焦免疫/炎症。来源为Blood，类型初步识别为RCT。摘要信息显示：Warm autoimmune hemolytic anemia (wAIHA) is a rare, life-threatening disease characterized by autoantibody-mediated destruction of red blood cells. Nipocalimab, an immunoselective neonatal Fc receptor blocker, reduces circulating immunoglobulin G levels, including autoantibodies implicated in wAIHA. The phase 2/3, randomized, 24-week, double-blind ENERGY study in participants with wAIHA evaluated nipocalimab 30 mg/kg IV every 4 weeks (n = 38), 15 mg/kg IV every 2 weeks (n = 38), and placebo (n = 39). The primary en... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42664110/
-15. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
-   - 来源：Nature Medicine
-   - 时间：2026-12-11
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature Medicine，类型初步识别为Phase 3 trial。摘要信息显示：<p>Nature Medicine, Published online: 11 December 2026; <a href="https://www.nature.com/articles/s41591-026-04841-5">doi:10.1038/s41591-026-04841-5</a></p>Multiomic analyses of the phase 3 monarchE trial, including more than 3,000 patients with HR+, HER2− high-risk early breast cancer, support adjuvant abemaciclib benefit across most molecular subgroups, and identify candidate resistance biomarkers. 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://www.nature.com/articles/s41591-026-04841-5
+14. 综合医学研究：Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.
+   - 来源：Nature medicine
+   - 时间：2026-Dec-12
+   - 摘要：这条内容聚焦综合医学。来源为Nature medicine，类型初步识别为RCT。摘要信息显示：当前未抓取到完整摘要，需要打开原文核对研究设计、样本量、主要终点和结论。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43180403/
+15. 肿瘤/血液肿瘤研究：1F10, a λ light chain amyloid-specific monoclonal antibody for targeted therapy for AL amyloidosis.
+   - 来源：Blood
+   - 时间：2026-Dec-10
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Blood，类型初步识别为Phase 3 trial。摘要信息显示：Immunoglobulin light chain (AL) amyloidosis is a fatal plasma cell dyscrasia characterized by the overproduction of misfolded λ or κ immunoglobulin light chains (LCs) produced by clonal plasma cells, which aggregate into amyloid fibrils that deposit in tissues and cause progressive organ damage. Although current anti-plasma cell therapies reduce the production of new amyloidogenic LCs, preexisting fibrils persist and continue to drive organ damage. Amyloid-targeting monoclonal antibodies birtamimab and anselamimab ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42526048/
