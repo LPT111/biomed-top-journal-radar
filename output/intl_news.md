@@ -1,89 +1,92 @@
 # 国际顶刊与医学科学新闻
 
-1. 肿瘤/血液肿瘤研究：Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.
+1. 肿瘤/血液肿瘤研究：Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.
+   - 来源：JAMA
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy.
+OBJECTIVE: To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43185215/
+2. 肿瘤/血液肿瘤研究：Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia.
+   - 来源：The New England journal of medicine
+   - 时间：2026-Dec-13
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: The feasibility of adding ivosidenib, an isocitrate dehydrogenase 1 (IDH1) inhibitor, to intensive chemotherapy was shown previously in patients with newly diagnosed IDH1-mutant acute myeloid leukemia (AML).
+METHODS: In this phase 3, double-blind, placebo-controlled trial, we enrolled patients with newly diagnosed IDH1-mutant AML or myelodysplastic syndrome (MDS) with excess blasts 2 who were eligible for intensive chemotherapy. Patients were randomly assigned in a 1:1 ratio to receive oral ivosidenib (... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43183190/
+3. 肿瘤/血液肿瘤研究：Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.
    - 来源：JAMA oncology
    - 时间：2026-Dec-12
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Randomized evidence for daratumumab plus a combination of carfilzomib, lenalidomide, and dexamethasone (KRd) in patients with newly diagnosed multiple myeloma (NDMM), irrespective of transplant eligibility, is needed.
 OBJECTIVE: To compare minimal residual disease (MRD) negativity with daratumumab plus KRd vs KRd.
 DESIGN, SETTING, AND PARTICIPANTS: This open-label, phase 2 randomized clinical trial enrolled adults aged 18 to 75 years with NDMM at 7 US academic centers from February 2020 through December... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43180180/
-2. 肿瘤/血液肿瘤研究：Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.
+4. 综合医学研究：Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.
    - 来源：The New England journal of medicine
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. However, recurrence develops in up to one quarter of patients within 5 years after diagnosis, and a continuous risk persists for decades.
-METHODS: In this phase 3, multinational, open-label, randomized trial, we enrolled patients with ER-positive, human epidermal growth factor receptor 2 (HER2)-negative, stage I, II, or III, intermediate- or high-risk early breast cancer... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43111415/
-3. 免疫/炎症研究：Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦综合医学。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed.
+METHODS: In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43190641/
+5. 免疫/炎症研究：Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.
    - 来源：The New England journal of medicine
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Sibeprenlimab, a humanized monoclonal antibody, selectively inhibits the cytokine A proliferation-inducing ligand (APRIL), a key driver of IgA nephropathy. Preliminary trial results with regard to the primary end point of the 24-hour urinary protein-to-creatinine ratio at 9 months after treatment as compared with baseline have been reported, but secondary end points, including outcomes regarding estimated glomerular filtration rate (eGFR), have not.
-METHODS: We randomly assigned adults with IgA nephropa... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42911185/
-4. 心血管研究：Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为Phase 3 trial。摘要信息显示：BACKGROUND: Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.
+METHODS: We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalido... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43190629/
+6. 综合医学研究：Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial.
+   - 来源：JAMA internal medicine
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦综合医学。来源为JAMA internal medicine，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Nebulized β2-agonists and intravenous insulin-dextrose are commonly used to lower potassium concentration in individuals with acute hyperkalemia, but their comparative effectiveness in the emergency department is uncertain.
+OBJECTIVE: To compare intravenous insulin-dextrose, nebulized salbutamol, and their combination for reducing potassium concentration in adults presenting to the emergency department with hyperkalemia.
+DESIGN, SETTING, AND PARTICIPANTS: This multicenter, open-label, superiority random... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43185201/
+7. 肿瘤/血液肿瘤研究：Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma.
    - 来源：The New England journal of medicine
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦心血管。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Approximately one half of patients undergoing transcatheter aortic-valve implantation (TAVI) have concomitant coronary artery disease. Although percutaneous coronary intervention (PCI) is often performed before TAVI, the preferred treatment strategy has not been established.
-METHODS: We conducted an international, open-label, randomized, noninferiority trial at 48 centers in Europe. Patients with severe aortic stenosis and coronary artery disease were randomly assigned in a 1:1 ratio to a strategy of ei... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42670987/
-5. 肿瘤/血液肿瘤研究：Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.
-   - 来源：The New England journal of medicine
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: The standard of care for patients with muscle-invasive bladder cancer continues to evolve. Whether perioperative durvalumab, with or without tremelimumab, plus neoadjuvant enfortumab vedotin is effective in such patients is unknown.
-METHODS: In this phase 3 open-label trial, we randomly assigned, in a 1:1:1 ratio, patients with muscle-invasive bladder cancer who were ineligible for or declined cisplatin-based chemotherapy to receive neoadjuvant durvalumab-enfortumab vedotin every 3 weeks for three cycle... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42929692/
-6. 心血管研究：Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.
-   - 来源：JAMA
-   - 时间：2026-Dec-11
-   - 摘要：这条内容聚焦心血管。来源为JAMA，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia.
-OBJECTIVE: To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke.
-DESIGN, SETTING, AND PARTICIPANTS: Mu... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43170720/
-7. 心血管研究：Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.
-   - 来源：JAMA
-   - 时间：2026-Dec-11
-   - 摘要：这条内容聚焦心血管。来源为JAMA，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies.
-OBJECTIVE: To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke.
-DESIGN, SETTING, AND PARTICIPANTS: A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patient... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43170719/
-8. 肿瘤/血液肿瘤研究：Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial.
-   - 来源：Nature cancer
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Phase 2 trial。摘要信息显示：Brenetafusp is an immune-mobilizing monoclonal T cell receptor against cancer (ImmTAC) bispecific T cell engager (PRAME×CD3) targeting the cancer testis antigen PRAME. We report results from the open-label, multicenter, phase 1 dose-escalation component of a first-in-human phase 1/2 trial. In monotherapy cohorts, 126 HLA-A*02:01-positive patients with advanced solid tumors received brenetafusp 0.3-320 μg weekly intravenously. The primary objectives were to assess safety and identify the maximum tolerated dose (MTD)... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43167395/
-9. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.
-   - 来源：Nature medicine
-   - 时间：2026-Dec-11
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature medicine，类型初步识别为Phase 3 trial。摘要信息显示：Adjuvant CDK4/6 inhibitor therapy is the standard of care for HR+, HER2-, high-risk early breast cancer, yet biomarkers predictive of treatment response remain undefined. We performed exploratory multiomic analyses of tumours from patients in the global, open-label, randomised phase 3 monarchE trial of adjuvant endocrine therapy (ET) with or without abemaciclib (median follow-up: 6.3 years). The trial met its primary endpoint of invasive disease-free survival benefit (HR 0.73, 95% CI 0.66-0.82). Among the 5,637 int... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43172678/
-10. 肿瘤/血液肿瘤研究：Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.
-   - 来源：JAMA oncology
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Low-dose tamoxifen reduces mammographic density after 6 months of treatment, but whether the reduction persists after treatment ends is unknown.
-OBJECTIVE: To determine whether density reduction after 6 months of low-dose tamoxifen was sustained during 5 years after discontinuation and identify modifiers of durability.
-DESIGN, SETTING, AND PARTICIPANTS: This secondary analysis of the KARISMA trial, a double-blind, placebo-controlled, 6-arm, dose-determination phase 2 randomized clinical trial was conduc... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43165736/
-11. 肿瘤/血液肿瘤研究：Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.
-   - 来源：Cell metabolism
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cell metabolism，类型初步识别为Phase 2 trial。摘要信息显示：Hypofractionated radiotherapy (HFRT) remodels the tumor immune microenvironment (TIME), but the underlying metabolic crosstalk in microsatellite-stable (MSS) colorectal cancer (CRC) remains unclear. Here, we demonstrate that HFRT-exposed CRC cells upregulate the ketogenic enzyme HMGCS2 through the transcription factor KLF10, driving β-hydroxybutyrate (β-HB) accumulation in the TIME. This tumor-derived β-HB predominantly acts on monocyte-derived macrophages (MDMs), and this metabolic interaction dominates HFRT-induc... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43166482/
-12. 肿瘤/血液肿瘤研究：Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.
-   - 来源：Cancer cell
-   - 时间：2026-Dec-11
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cancer cell，类型初步识别为Clinical trial。摘要信息显示：Currently, there are no predictors of clinical outcome in brain tumors treated with oncolytic virotherapy. We analyzed surgical specimens from a window-of-opportunity trial of the oncolytic adenovirus Delta-24-RGD in malignant gliomas. Post-treatment T cell receptor diversity was positively associated with overall survival, and the abundance of spatially defined myeloid-T/NK-B/plasma immune triads was linked to both survival and TCR diversity. The triads displayed preferential perivascular distribution and exhibite... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43172212/
-13. 免疫/炎症研究：Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study.
-   - 来源：Blood
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦免疫/炎症。来源为Blood，类型初步识别为RCT。摘要信息显示：Warm autoimmune hemolytic anemia (wAIHA) is a rare, life-threatening disease characterized by autoantibody-mediated destruction of red blood cells. Nipocalimab, an immunoselective neonatal Fc receptor blocker, reduces circulating immunoglobulin G levels, including autoantibodies implicated in wAIHA. The phase 2/3, randomized, 24-week, double-blind ENERGY study in participants with wAIHA evaluated nipocalimab 30 mg/kg IV every 4 weeks (n = 38), 15 mg/kg IV every 2 weeks (n = 38), and placebo (n = 39). The primary en... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42664110/
-14. 综合医学研究：Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.
-   - 来源：Nature medicine
    - 时间：2026-Dec-12
-   - 摘要：这条内容聚焦综合医学。来源为Nature medicine，类型初步识别为RCT。摘要信息显示：当前未抓取到完整摘要，需要打开原文核对研究设计、样本量、主要终点和结论。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43180403/
-15. 肿瘤/血液肿瘤研究：1F10, a λ light chain amyloid-specific monoclonal antibody for targeted therapy for AL amyloidosis.
-   - 来源：Blood
-   - 时间：2026-Dec-10
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Blood，类型初步识别为Phase 3 trial。摘要信息显示：Immunoglobulin light chain (AL) amyloidosis is a fatal plasma cell dyscrasia characterized by the overproduction of misfolded λ or κ immunoglobulin light chains (LCs) produced by clonal plasma cells, which aggregate into amyloid fibrils that deposit in tissues and cause progressive organ damage. Although current anti-plasma cell therapies reduce the production of new amyloidogenic LCs, preexisting fibrils persist and continue to drive organ damage. Amyloid-targeting monoclonal antibodies birtamimab and anselamimab ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42526048/
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为Phase 3 trial。摘要信息显示：BACKGROUND: Mantle-cell lymphoma is currently unlikely to be cured with available treatments, and the disease affects older adults, who face substantial risks from standard chemoimmunotherapy. Zanubrutinib is a covalent Bruton's tyrosine kinase inhibitor with an established efficacy and safety profile in mantle-cell lymphoma.
+METHODS: In this phase 3 trial, we randomly assigned patients with previously untreated mantle-cell lymphoma who were 70 years of age or older, or 60 to 69 years of age and considered to be un... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43183195/
+8. 神经科学/神经疾病研究：Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls.
+   - 来源：The Lancet. Neurology
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦神经科学/神经疾病。来源为The Lancet. Neurology，类型初步识别为RCT。摘要信息显示：BACKGROUND: Huntington's disease is a progressive neurodegenerative disorder with no approved disease-modifying therapies. Ifezuntirgene inilparvovec (AMT-130) is a potential huntingtin-lowering gene therapy being investigated in clinical trials. We report 3-year safety and efficacy outcomes from two clinical trials versus matched natural history controls.
+METHODS: Data collected were pooled from two multicentre phase 1/2 trials: a USA-based, randomised, double-blind, sham-controlled study and a European open-label... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43186682/
+9. 肿瘤/血液肿瘤研究：CPS + EG and Neo-Bioscore predict individual outcomes but not trial results after neoadjuvant therapy for early breast cancer.
+   - 来源：Cancer cell
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cancer cell，类型初步识别为RCT。摘要信息显示：CPS + EG and Neo-Bioscore are prognostic scores estimating the risk of recurrence after neoadjuvant chemotherapy for early breast cancer, but can they predict the long-term outcomes in a clinical trial? In this study, we assessed their surrogacy values at patient level and trial level for long-term outcomes, using data from 8,359 patients across nine neoadjuvant randomized trials conducted by the German Breast Group (GBG) and AGO-B study group. We found that at the patient level, both scores were significantly asso... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42945961/
+10. 生物医药/细胞与基因治疗研究：Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial.
+   - 来源：Nature medicine
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦生物医药/细胞与基因治疗。来源为Nature medicine，类型初步识别为Phase 3 trial。摘要信息显示：Exagamglogene autotemcel (exa-cel) is a one-time, non-viral cell therapy that reactivates fetal hemoglobin (HbF) production via ex vivo CRISPR-Cas9 gene-editing of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) at the erythroid-specific enhancer region of BCL11A. Here we report the final results from the 24-month, phase 3 CLIMB THAL-111 trial of exa-cel in patients with transfusion-dependent β-thalassemia (TDT). Patients who completed the trial enrolled into a 13-year extension (CLIMB-131). Fifty-... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43187780/
+11. 生物医药/细胞与基因治疗研究：Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial.
+   - 来源：Nature medicine
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦生物医药/细胞与基因治疗。来源为Nature medicine，类型初步识别为Phase 3 trial。摘要信息显示：Exagamglogene autotemcel (exa-cel) is a one-time, nonviral cell therapy that reactivates fetal hemoglobin production via ex vivo CRISPR-Cas9 gene editing of autologous CD34+ hematopoietic stem and progenitor cells at the erythroid-specific enhancer region of BCL11A. Here we report final results from the 24-month, phase 3 CLIMB SCD-121 trial of exa-cel in patients with severe sickle cell disease (SCD). Patients who completed the trial enrolled into a 13-year extension study (CLIMB-131). Forty-six patients received e... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43187779/
+12. 综合医学研究：Efficacy of Arch Contouring Foot Orthoses for Midfoot Osteoarthritis : A Randomized Controlled Trial.
+   - 来源：Annals of internal medicine
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦综合医学。来源为Annals of internal medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Midfoot osteoarthritis is a common and disabling condition. Arch contouring foot orthoses are frequently used, but their efficacy is unknown.
+OBJECTIVE: To evaluate the efficacy of arch contouring foot orthoses for reducing pain in people with midfoot osteoarthritis.
+DESIGN: Parallel-group randomized controlled superiority trial. (Australian New Zealand Clinical Trials Registry: ACTRN12623000953639).
+SETTING: Community.
+PARTICIPANTS: 146 adults with symptomatic, radiographically confirmed midfoot osteoa... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43186244/
+13. 肿瘤/血液肿瘤研究：MRG004A, an antibody-drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study.
+   - 来源：Nature cancer
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Phase 2 trial。摘要信息显示：Tissue factor (TF) is overexpressed in solid tumors, including pancreatic ductal adenocarcinoma (PDAC), and is a potential target for antibody-drug conjugate (ADC) therapy. We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC. The primary endpoints were safety and tolerability, and determination of the maximum tolerated dose and recommended phase 2 dose; sec... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43187745/
+14. 免疫/炎症研究：Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma.
+   - 来源：The New England journal of medicine
+   - 时间：2026-Dec-12
+   - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为Phase 2 trial。摘要信息显示：BACKGROUND: Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. In a phase 1 study, anito-cel showed promising efficacy and safety results in patients with heavily pretreated relapsed or refractory multiple myeloma.
+METHODS: We conducted a phase 2, open-label, single-group study involving patients with relapsed or refractory multiple myeloma who ha... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43183165/
+15. 肿瘤/血液肿瘤研究：Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study.
+   - 来源：Cancer cell
+   - 时间：2026-Dec-14
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cancer cell，类型初步识别为Phase 2 trial。摘要信息显示：Fusobacterium nucleatum has been linked to chemoresistance and immune evasion in colorectal cancer (CRC), but therapeutic strategies targeting this bacterium remain limited. In this multicenter, single-arm, phase 2 trial (NCT06356597), 33 patients with Fusobacterium nucleatum-positive, microsatellite-stable metastatic CRC received the combination treatment of tislelizumab, fruquintinib, and the antimicrobial metronidazole. The primary endpoint was met, with a median progression-free survival of 6.0 months. The obje... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43025422/
