@@ -4,24 +4,24 @@
    - 来源：Bing News CN
    - 时间：Mon, 10 Oct 2016 17:00:00 GMT
    - 摘要：这条内容聚焦综合医学。来源为Bing News CN，类型初步识别为RCT。摘要信息显示：韩国首尔--(BUSINESS WIRE)--(美国商业资讯)--以“以韩国人中最新确诊的胶质母细胞瘤患者为对象，并用标准疗法和基于CIK诱导杀伤细胞的细胞免疫治疗法的第三期随机临床试验(Phase III randomized trial ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b217272fcb34868b26b6c1614e4e25e&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20161010006223%2fzh-CN&c=11278476615568585247&mkt=en-us
-2. 从实验室到临床：细胞与基因治疗的临床试验及转化
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22653c59c04ac8a6759785d6987927&url=https%3a%2f%2fwww.businesswire.com%2fnews%2fhome%2f20161010006223%2fzh-CN&c=11278476615568585247&mkt=en-us
+2. 世界浙商网-康佰裕生物双引擎CAR-T 破解 AML 治疗困局，中国创新药再添硬核成果 - 世界浙商网
+   - 来源：Google News CN
+   - 时间：Wed, 16 Dec 2026 07:46:20 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcmFXNzY0a1lydzdVdjdoTXFRRWlGVnVQZ2hmamM0WWRDMlh1bWxjdmRJRE1yUktLdnQ5ZVRTRWRIRTctNFNHbi1WcHVfZVlBWlE?oc=5" target="_blank">世界浙商网-康佰裕生物双引擎CAR-T 破解 AML 治疗困局，中国创新药再添硬核成果</a>&nbsp;&nbsp;<font color="#6f6f6f">世界浙商网</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcmFXNzY0a1lydzdVdjdoTXFRRWlGVnVQZ2hmamM0WWRDMlh1bWxjdmRJRE1yUktLdnQ5ZVRTRWRIRTctNFNHbi1WcHVfZVlBWlE?oc=5
+3. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN
    - 时间：Wed, 11 Dec 2024 06:18:00 GMT
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：我们正处在医学变革的时代，基因与细胞治疗的巨大潜力，即将彻底改变一系列疾病的治疗。近年来，细胞与基因治疗领域所取得的进展令人瞩目，其中开创性的一个例子就是CAR-T细胞疗法。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b217272fcb34868b26b6c1614e4e25e&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
-3. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
-   - 来源：Google News CN
-   - 时间：Tue, 15 Dec 2026 11:05:46 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5" target="_blank">科大汇聚全球专家推动心血管医疗发展| 香港科大</a>&nbsp;&nbsp;<font color="#6f6f6f">HKUST</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5
-4. 一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相 - 摩熵医药
-   - 来源：Google News CN
-   - 时间：Tue, 15 Dec 2026 02:53:59 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfVldUVUpJVlRPdGNLYTVuMDEyNU5XNm11TTBqQVdzeWVTVVh6ZFN1emlSQzFCNjBCbjBTdWl6LUk5bExqbnJ2MUVqZ1VWckhQT2Vaa01aQ0N6UQ?oc=5" target="_blank">一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相</a>&nbsp;&nbsp;<font color="#6f6f6f">摩熵医药</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfVldUVUpJVlRPdGNLYTVuMDEyNU5XNm11TTBqQVdzeWVTVVh6ZFN1emlSQzFCNjBCbjBTdWl6LUk5bExqbnJ2MUVqZ1VWckhQT2Vaa01aQ0N6UQ?oc=5
-5. 科学家研发新型CAR-T疗法，让免疫细胞“进驻”大脑治疗阿尔茨海默病
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22653c59c04ac8a6759785d6987927&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+4. GPC3 CAR-T疗法Ori-C101帮二线失败的肝癌缩小96%
    - 来源：Bing News CN
-   - 时间：Tue, 08 Dec 2026 15:33:00 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：尽管如此，这项研究不仅打破了人们对大脑免疫机制的固有认知，也为脑部疾病治疗开辟了一套全新的活细胞平台。在未来，科学家或许可以给这些新型CAR-T细胞更换不同的“导航”与治疗组件，为阿尔茨海默病、帕金森病乃至顽固的脑部肿瘤带来新的治疗可能。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b217272fcb34868b26b6c1614e4e25e&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34654825&c=17996882773412520209&mkt=en-us
+   - 时间：Tue, 15 Dec 2026 17:56:00 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：每年，中国有超过40万人死于肝癌。很多家庭经历的是这样一条路：确诊时已是晚期，手术做不了，熬过一线、二线治疗后耐药进展，最终等到一句"后线没有标准方案了"。这句话，压垮了无数家庭。 但现在，这个局面正在被国产GPC3 CAR-T疗法Ori-C101打破。 肝癌后线治疗，为何长期陷入绝境 肝癌被称为"沉默的癌"，因为肝脏没有痛觉神经，患者往往没有明显不适，一旦发现，70%至80%已是中晚期。 数字非 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22653c59c04ac8a6759785d6987927&url=https%3a%2f%2fwww.sohu.com%2fa%2f1115632143_120867875&c=12323400146051808664&mkt=en-us
+5. STTT丨体内CAR-T细胞疗法：工程化平台与临床转化 - https://ihemato.com/
+   - 来源：Google News CN
+   - 时间：Tue, 15 Dec 2026 13:42:48 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kRHpZQnVieTZqWkROUTFxQm91ZnpBZVB6S2tKRUpLcHNCcWwxUGNTV1JDejYxaVVjWV9qS1pQMFhQWURTSEVNOHZB?oc=5" target="_blank">STTT丨体内CAR-T细胞疗法：工程化平台与临床转化</a>&nbsp;&nbsp;<font color="#6f6f6f">https://ihemato.com/</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kRHpZQnVieTZqWkROUTFxQm91ZnpBZVB6S2tKRUpLcHNCcWwxUGNTV1JDejYxaVVjWV9qS1pQMFhQWURTSEVNOHZB?oc=5

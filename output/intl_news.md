@@ -12,25 +12,24 @@ OBJECTIVE: To test coprimary hypotheses that Tokyo strain BCG is noninferior to 
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: The feasibility of adding ivosidenib, an isocitrate dehydrogenase 1 (IDH1) inhibitor, to intensive chemotherapy was shown previously in patients with newly diagnosed IDH1-mutant acute myeloid leukemia (AML).
 METHODS: In this phase 3, double-blind, placebo-controlled trial, we enrolled patients with newly diagnosed IDH1-mutant AML or myelodysplastic syndrome (MDS) with excess blasts 2 who were eligible for intensive chemotherapy. Patients were randomly assigned in a 1:1 ratio to receive oral ivosidenib (... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43183190/
-3. 肿瘤/血液肿瘤研究：Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.
-   - 来源：JAMA oncology
-   - 时间：2026-Dec-12
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Randomized evidence for daratumumab plus a combination of carfilzomib, lenalidomide, and dexamethasone (KRd) in patients with newly diagnosed multiple myeloma (NDMM), irrespective of transplant eligibility, is needed.
-OBJECTIVE: To compare minimal residual disease (MRD) negativity with daratumumab plus KRd vs KRd.
-DESIGN, SETTING, AND PARTICIPANTS: This open-label, phase 2 randomized clinical trial enrolled adults aged 18 to 75 years with NDMM at 7 US academic centers from February 2020 through December... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43180180/
-4. 综合医学研究：Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.
+3. 综合医学研究：Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-15
    - 摘要：这条内容聚焦综合医学。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed.
 METHODS: In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43190641/
-5. 免疫/炎症研究：Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.
+4. 免疫/炎症研究：Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-15
    - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为Phase 3 trial。摘要信息显示：BACKGROUND: Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options.
 METHODS: We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalido... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43190629/
+5. 心血管研究：Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.
+   - 来源：JAMA
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦心血管。来源为JAMA，类型初步识别为RCT。摘要信息显示：IMPORTANCE: For patients with atrioventricular block requiring high-burden ventricular pacing, the optimal pacing strategy to reduce heart failure (HF) and all-cause mortality remains uncertain. Robust comparative evidence on the clinical outcomes of left bundle-branch area pacing (LBBAP) vs right ventricular pacing (RVP) in this population is needed.
+OBJECTIVE: To compare 24-month clinical outcomes of LBBAP vs RVP in patients with atrioventricular block and preserved left ventricular ejection fraction (LVEF; ≥50%)... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42949742/
 6. 综合医学研究：Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial.
    - 来源：JAMA internal medicine
    - 时间：2026-Dec-14
@@ -79,14 +78,15 @@ PARTICIPANTS: 146 adults with symptomatic, radiographically confirmed midfoot os
    - 时间：2026-Dec-14
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Phase 2 trial。摘要信息显示：Tissue factor (TF) is overexpressed in solid tumors, including pancreatic ductal adenocarcinoma (PDAC), and is a potential target for antibody-drug conjugate (ADC) therapy. We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC. The primary endpoints were safety and tolerability, and determination of the maximum tolerated dose and recommended phase 2 dose; sec... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43187745/
-14. 免疫/炎症研究：Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma.
-   - 来源：The New England journal of medicine
-   - 时间：2026-Dec-12
-   - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为Phase 2 trial。摘要信息显示：BACKGROUND: Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. In a phase 1 study, anito-cel showed promising efficacy and safety results in patients with heavily pretreated relapsed or refractory multiple myeloma.
-METHODS: We conducted a phase 2, open-label, single-group study involving patients with relapsed or refractory multiple myeloma who ha... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43183165/
-15. 肿瘤/血液肿瘤研究：Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study.
+14. 肿瘤/血液肿瘤研究：Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study.
    - 来源：Cancer cell
    - 时间：2026-Dec-14
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Cancer cell，类型初步识别为Phase 2 trial。摘要信息显示：Fusobacterium nucleatum has been linked to chemoresistance and immune evasion in colorectal cancer (CRC), but therapeutic strategies targeting this bacterium remain limited. In this multicenter, single-arm, phase 2 trial (NCT06356597), 33 patients with Fusobacterium nucleatum-positive, microsatellite-stable metastatic CRC received the combination treatment of tislelizumab, fruquintinib, and the antimicrobial metronidazole. The primary endpoint was met, with a median progression-free survival of 6.0 months. The obje... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43025422/
+15. 重症医学/急危重症研究：Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.
+   - 来源：JAMA
+   - 时间：2026-Dec-15
+   - 摘要：这条内容聚焦重症医学/急危重症。来源为JAMA，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Rigorous evidence for inhaled sedation using isoflurane in mechanically ventilated patients with acute hypoxemic respiratory failure (AHRF) is limited.
+OBJECTIVE: To evaluate whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with AHRF.
+DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, effectiveness, open-label, superiority, randomized clinical trial in 14 intensive care units (ICUs) in Canada. Adults (≥18 y... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42872958/
