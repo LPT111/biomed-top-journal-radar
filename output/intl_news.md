@@ -1,28 +1,28 @@
 # 国际顶刊与医学科学新闻
 
-1. 心血管研究：Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.
+1. 代谢/肥胖/糖尿病研究：Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.
+   - 来源：The lancet. Diabetes & endocrinology
+   - 时间：2026-Dec-18
+   - 摘要：这条内容聚焦代谢/肥胖/糖尿病。来源为The lancet. Diabetes & endocrinology，类型初步识别为RCT。摘要信息显示：BACKGROUND: Ribupatide (HRS9531) is a GLP-1/glucose-dependent insulinotropic polypeptide (GIP) receptor dual agonist. Its once-weekly injectable formulation was associated with substantial weight loss in a phase 3 trial, but the efficacy and safety of oral ribupatide in Chinese adults with obesity remain unknown. We aimed to evaluate the efficacy and safety of oral ribupatide in Chinese adults with obesity.
+METHODS: In this multicentre, randomised, double-blind, placebo-controlled, phase 2 trial done at 16 sites in... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43211659/
+2. 心血管研究：Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.
    - 来源：Nature communications
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦心血管。来源为Nature communications，类型初步识别为RCT。摘要信息显示：Novel strategies are needed to improve tuberculosis (TB) treatment outcomes. In this phase 2b randomised, double-blind, placebo-controlled trial, adults with newly diagnosed pulmonary TB were randomly assigned to standard TB treatment plus acetylsalicylic acid (ASA, 300 mg), ibuprofen (IBU, 400 mg) or placebo for 8 weeks. The co-primary endpoints were time to a 67% reduction in the clinical TB score (TBS) and time to stable sputum culture conversion (SCC). Of 221 randomised participants, 210 were analysed (n = 70 p... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43206411/
-2. 肿瘤/血液肿瘤研究：Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.
+3. 肿瘤/血液肿瘤研究：Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Intismeran autogene (intismeran) is an individualized neoantigen therapy that is designed to induce new T-cell responses and expand preexisting T-cell responses against patient-specific tumor neoantigens, which may potentially improve the efficacy of adjuvant therapy in patients with melanoma.
 METHODS: In this phase 3, double-blind trial, we randomly assigned patients with completely resected stage IIB to IV cutaneous melanoma in a 2:1 ratio to receive intramuscular intismeran (at a dose of 1 mg) or pla... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43013837/
-3. 免疫/炎症研究：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.
+4. 免疫/炎症研究：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Nonobstructive hypertrophic cardiomyopathy (HCM) is a common condition that is associated with substantial morbidity and no proven medical therapy. Whether treatment with aficamten, a cardiac myosin inhibitor, can benefit patients with this condition is unknown.
 METHODS: In this phase 3, multinational, double-blind trial, we randomly assigned adults with symptomatic nonobstructive HCM in a 1:1 ratio to receive aficamten (starting dose, 5 mg; maximum dose, 20 mg) or placebo for up to 72 weeks. The dual p... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42663312/
-4. 免疫/炎症研究：Verekitug for the treatment of chronic rhinosinusitis with nasal polyps (VIBRANT): a double-blind, randomised, placebo-controlled, phase 2 trial.
-   - 来源：The Lancet. Respiratory medicine
-   - 时间：2026-Dec-16
-   - 摘要：这条内容聚焦免疫/炎症。来源为The Lancet. Respiratory medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Verekitug, a novel, high-affinity, fully human monoclonal thymic stromal lymphopoietin (TSLP) receptor antibody, inhibits type 2 inflammation in chronic rhinosinusitis with nasal polyps (CRSwNP). We aimed to evaluate efficacy and safety of verekitug in patients with CRSwNP.
-METHODS: VIBRANT was a double-blind, randomised, placebo-controlled, phase 2 trial done at 44 clinical research and medical sites in the Czech Republic, Germany, Poland, Spain, and the USA. Patients aged 18-85 years with physician-di... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43198575/
 5. 肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
    - 来源：JAMA oncology
    - 时间：2026-Dec-17
@@ -65,23 +65,23 @@ METHODS: In this rapid, living systematic evidence synthesis and meta-analysis, 
 OBJECTIVE: To evaluate the association between longitudinal driver-informed circulating tumor DNA (ctDNA) molecular residual disease (MRD) status and recurrence risk, as well as compare longitudinal surveillance with postoperative landmark assessments.
 DESIGN, SETTING, AND PARTICIPA... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43203449/
-12. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
+12. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
+   - 来源：Nature communications
+   - 时间：2026-Dec-18
+   - 摘要：这条内容聚焦感染/疫苗。来源为Nature communications，类型初步识别为RCT。摘要信息显示：当前未抓取到完整摘要，需要打开原文核对研究设计、样本量、主要终点和结论。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43212299/
+13. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
    - 来源：Nature Medicine
    - 时间：2026-12-11
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature Medicine，类型初步识别为Phase 3 trial。摘要信息显示：<p>Nature Medicine, Published online: 11 December 2026; <a href="https://www.nature.com/articles/s41591-026-04841-5">doi:10.1038/s41591-026-04841-5</a></p>Multiomic analyses of the phase 3 monarchE trial, including more than 3,000 patients with HR+, HER2− high-risk early breast cancer, support adjuvant abemaciclib benefit across most molecular subgroups, and identify candidate resistance biomarkers. 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://www.nature.com/articles/s41591-026-04841-5
-13. 肿瘤/血液肿瘤研究：Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis.
+14. 肿瘤/血液肿瘤研究：Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis.
    - 来源：Nature cancer
    - 时间：2026-Dec-16
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Translational research。摘要信息显示：Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable. Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancreatic ductal adenocarcinoma (PDAC). Here, we show that tumor cell PTHrP is elevated in patients with cachectic PDAC and use mouse models to functionally demonstra... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43206572/
-14. 肿瘤/血液肿瘤研究：TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis.
+15. 肿瘤/血液肿瘤研究：TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis.
    - 来源：Nature cancer
    - 时间：2026-Dec-16
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Original research。摘要信息显示：BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear. Here we show that TET2-mu... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43199678/
-15. 免疫/炎症研究：Ecological determinants of disease and immunity in myelodysplastic syndromes.
-   - 来源：Nature
-   - 时间：2026-Dec-16
-   - 摘要：这条内容聚焦免疫/炎症。来源为Nature，类型初步识别为Translational research。摘要信息显示：Myelodysplastic syndromes (MDS) are clonal haematopoietic malignancies characterized by ineffective haematopoiesis, dysplastic morphology and risk of progression to acute myeloid leukaemia1. Genomic alterations intrinsic to malignant MDS disease-initiating cells have been well characterized2. However, molecular assessments of the bone marrow in situ have been limited3-5. Here we present single-cell spatial assessment of gene expression and T cell receptors, as well as MDS-defining mutations and RNA isoforms, within... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43199578/
