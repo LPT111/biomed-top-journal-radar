@@ -1,4 +1,4 @@
-# 医学科学新闻推文候选草稿｜2026-12-20 10:21:27
+# 医学科学新闻推文候选草稿｜2026-12-21 10:39:18
 
 ## 1. 世界浙商网-康佰裕生物双引擎CAR-T 破解 AML 治疗困局，中国创新药再添硬核成果 - 世界浙商网
 
@@ -50,38 +50,11 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba8df874650bf353d5c2baedb36&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2891573a8243949cfd9e4c71146704&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
 
 ---
 
-## 3. 中外学者共商人工智能助推公共卫生事业发展
-
-【医学科学新闻】中外学者共商人工智能助推公共卫生事业发展
-
-一、为什么重要
-Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Bing News CN｜Wed, 06 Nov 2024 03:55:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba9d62d4a729267c647085e9acd&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f11%2f533402.shtm&c=5817020902269294797&mkt=en-us
-
----
-
-## 4. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
+## 3. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
 
 【医学科学新闻】谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
 
@@ -104,11 +77,11 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 02 Dec 2026 02:08:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba8df874650bf353d5c2baedb36&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
+Bing News CN｜Wed, 02 Dec 2026 02:08:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2891573a8243949cfd9e4c71146704&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
 
 ---
 
-## 5. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
+## 4. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
 
 【医学科学新闻】科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
 
@@ -132,6 +105,33 @@ Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其�
 
 七、参考信息
 Google News CN｜Tue, 15 Dec 2026 11:05:46 GMT｜https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5
+
+---
+
+## 5. AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
+
+【医学科学新闻】AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
+
+一、为什么重要
+Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Bing News CN｜Tue, 08 Dec 2026 19:12:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289157112a450585dc32227643afb0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
 
 ---
 

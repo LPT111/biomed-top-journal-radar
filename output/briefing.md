@@ -1,4 +1,4 @@
-# 全医学科学新闻雷达｜2026-12-20 10:21:27
+# 全医学科学新闻雷达｜2026-12-21 10:39:18
 
 - 今日新闻：20 条
 - 中文来源：5 条
@@ -14,20 +14,20 @@
    - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 2. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba8df874650bf353d5c2baedb36&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2891573a8243949cfd9e4c71146704&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-3. 中外学者共商人工智能助推公共卫生事业发展
+3. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba9d62d4a729267c647085e9acd&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f11%2f533402.shtm&c=5817020902269294797&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
-   - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273ba8df874650bf353d5c2baedb36&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2891573a8243949cfd9e4c71146704&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-5. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
+4. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
    - 来源：Google News CN｜类型：Medical news｜分数：26
    - 链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5
    - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+5. AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
+   - 来源：Bing News CN｜类型：Medical news｜分数：26
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289157112a450585dc32227643afb0&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
+   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 6. 代谢/肥胖/糖尿病研究：Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.
    - 来源：The lancet. Diabetes & endocrinology｜类型：RCT｜分数：102
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43211659/
