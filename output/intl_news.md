@@ -23,65 +23,71 @@ METHODS: In this phase 3, double-blind trial, we randomly assigned patients with
    - 摘要：这条内容聚焦免疫/炎症。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Nonobstructive hypertrophic cardiomyopathy (HCM) is a common condition that is associated with substantial morbidity and no proven medical therapy. Whether treatment with aficamten, a cardiac myosin inhibitor, can benefit patients with this condition is unknown.
 METHODS: In this phase 3, multinational, double-blind trial, we randomly assigned adults with symptomatic nonobstructive HCM in a 1:1 ratio to receive aficamten (starting dose, 5 mg; maximum dose, 20 mg) or placebo for up to 72 weeks. The dual p... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42663312/
-5. 肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
+5. 感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
+   - 来源：JAMA internal medicine
+   - 时间：2026-Dec-21
+   - 摘要：这条内容聚焦感染/疫苗。来源为JAMA internal medicine，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Relapse is common after glucocorticoid therapy for newly diagnosed immune thrombocytopenia (ITP). Low-dose decitabine may restore immune tolerance and promote megakaryocyte maturation, but its efficacy in combination with dexamethasone as first-line treatment for newly diagnosed ITP is unknown.
+OBJECTIVE: To determine whether decitabine plus dexamethasone improves sustained platelet response compared with dexamethasone alone in adult patients.
+DESIGN, SETTING, AND PARTICIPANTS: This multicenter, open-la... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43222217/
+6. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
+   - 来源：JAMA pediatrics
+   - 时间：2026-Dec-21
+   - 摘要：这条内容聚焦重症医学/急危重症。来源为JAMA pediatrics，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Septic shock remains one of the leading causes of death among critically ill children worldwide. Whether hydrocortisone alone or in combination with vitamin C accelerates shock reversal in pediatric sepsis is unclear.
+OBJECTIVE: To assess whether hydrocortisone alone or the combination of vitamin C and hydrocortisone accelerates shock reversal in children admitted to the pediatric intensive care unit (PICU) with septic shock.
+DESIGN, SETTING, AND PARTICIPANTS: This investigator-initiated, open-label ran... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43222190/
+7. 肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
    - 来源：JAMA oncology
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为RCT。摘要信息显示：IMPORTANCE: The CO.21/CHALLENGE randomized clinical trial demonstrated improved disease-free and overall survival with a 3-year structured exercise program (SEP) following adjuvant chemotherapy for colon cancer. Understanding predictors of adherence and behavior change may guide implementation.
 OBJECTIVE: To describe factors associated with adherence to the SEP and achieving the moderate to vigorous physical activity (MVPA) target.
 DESIGN, SETTING, AND PARTICIPANTS: This prespecified secondary analysis of a phase 3... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43203486/
-6. 肿瘤/血液肿瘤研究：Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial.
+8. 肿瘤/血液肿瘤研究：Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial.
    - 来源：Nature communications
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature communications，类型初步识别为Phase 2 trial。摘要信息显示：A multicenter single arm phase II trial of lenvatinib and pembrolizumab was conducted in aggressive variant or neuroendocrine prostate cancer (AVPC/NEPC) [NCT04848337] Eligibility included males with AVPC/NEPC. Normal marrow, renal and liver function were required. Primary endpoint was 6-month progression free survival (PFS), secondary endpoints included safety, overall survival (OS), objective response rate and duration of response. Treatment was a combination of lenvatinib orally daily at a starting dose of 20 mg... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43206402/
-7. 综合医学研究：Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.
+9. 综合医学研究：Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦综合医学。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Atacicept resulted in a significantly greater reduction in the urinary protein-to-creatinine ratio than placebo in a previously published analysis of this trial, ORIGIN 3. Final prespecified efficacy results are reported here.
 METHODS: We randomly assigned adults with biopsy-confirmed IgA nephropathy to receive weekly subcutaneous atacicept at a dose of 150 mg or placebo. We carried out final analyses of two secondary end points: the change in the estimated glomerular filtration rate (eGFR) at week 52 a... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/42911181/
-8. 肿瘤/血液肿瘤研究：Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.
+10. 肿瘤/血液肿瘤研究：Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为The New England journal of medicine，类型初步识别为Phase 2 trial。摘要信息显示：BACKGROUND: Human epidermal growth factor receptor 2 (HER2) mutation has been established as an oncogenic driver in non-small-cell lung cancer (NSCLC). Sevabertinib is an oral, reversible tyrosine kinase inhibitor for the treatment of advanced NSCLC with HER2 mutations.
 METHODS: We conducted an open-label, multicohort, phase 1-2 study to evaluate sevabertinib at a dose of 20 mg twice daily in patients with advanced or metastatic HER2-mutant NSCLC. Previously untreated patients were enrolled in cohort F, and previou... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43198042/
-9. 感染/疫苗研究：Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.
+11. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
+   - 来源：JAMA internal medicine
+   - 时间：2026-Dec-21
+   - 摘要：这条内容聚焦综合医学。来源为JAMA internal medicine，类型初步识别为RCT。摘要信息显示：IMPORTANCE: Opioid-related harms arise from initial, ongoing, and prolonged high-dose opioid prescribing.
+OBJECTIVE: To assess whether a system-level behavioral intervention changes opioid prescriptions for patients whose risk of dependence or harm could increase.
+DESIGN, SETTING, AND PARTICIPANTS: This cluster randomized clinical trial of primary care clinics in California and Illinois included opioid-naive, recently exposed, or long-term high-dose opioid encounters with patients 18 years or older. Clinics were ra... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43222218/
+12. 感染/疫苗研究：Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.
    - 来源：The Lancet. Respiratory medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦感染/疫苗。来源为The Lancet. Respiratory medicine，类型初步识别为RCT。摘要信息显示：BACKGROUND: Following regulatory approvals of new respiratory syncytial virus (RSV) immunisation products in several jurisdictions since 2022, synthesising their efficacy and real-world effectiveness is crucial for informing immunisation policy. We aimed to assess the efficacy and effectiveness of these products against clinically meaningful outcomes across target populations and examine the duration of protection.
 METHODS: In this rapid, living systematic evidence synthesis and meta-analysis, we searched Embase, M... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43205423/
-10. 感染/疫苗研究：Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease.
+13. 感染/疫苗研究：Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease.
    - 来源：The New England journal of medicine
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦感染/疫苗。来源为The New England journal of medicine，类型初步识别为RCT。摘要信息显示：当前未抓取到完整摘要，需要打开原文核对研究设计、样本量、主要终点和结论。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43198049/
-11. 肿瘤/血液肿瘤研究：Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.
+14. 肿瘤/血液肿瘤研究：Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.
    - 来源：JAMA oncology
    - 时间：2026-Dec-17
    - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为JAMA oncology，类型初步识别为Translational research。摘要信息显示：IMPORTANCE: Postoperative recurrence risk remains substantial after curative-intent resection of stage III driver-variant non-small cell lung cancer (NSCLC), and scalable strategies for identifying molecular residual disease are needed.
 OBJECTIVE: To evaluate the association between longitudinal driver-informed circulating tumor DNA (ctDNA) molecular residual disease (MRD) status and recurrence risk, as well as compare longitudinal surveillance with postoperative landmark assessments.
 DESIGN, SETTING, AND PARTICIPA... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43203449/
-12. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
+15. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
    - 来源：Nature communications
    - 时间：2026-Dec-18
    - 摘要：这条内容聚焦感染/疫苗。来源为Nature communications，类型初步识别为RCT。摘要信息显示：当前未抓取到完整摘要，需要打开原文核对研究设计、样本量、主要终点和结论。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43212299/
-13. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
-   - 来源：Nature Medicine
-   - 时间：2026-12-11
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature Medicine，类型初步识别为Phase 3 trial。摘要信息显示：<p>Nature Medicine, Published online: 11 December 2026; <a href="https://www.nature.com/articles/s41591-026-04841-5">doi:10.1038/s41591-026-04841-5</a></p>Multiomic analyses of the phase 3 monarchE trial, including more than 3,000 patients with HR+, HER2− high-risk early breast cancer, support adjuvant abemaciclib benefit across most molecular subgroups, and identify candidate resistance biomarkers. 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://www.nature.com/articles/s41591-026-04841-5
-14. 肿瘤/血液肿瘤研究：Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis.
-   - 来源：Nature cancer
-   - 时间：2026-Dec-16
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Translational research。摘要信息显示：Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable. Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancreatic ductal adenocarcinoma (PDAC). Here, we show that tumor cell PTHrP is elevated in patients with cachectic PDAC and use mouse models to functionally demonstra... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43206572/
-15. 肿瘤/血液肿瘤研究：TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis.
-   - 来源：Nature cancer
-   - 时间：2026-Dec-16
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Nature cancer，类型初步识别为Original research。摘要信息显示：BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear. Here we show that TET2-mu... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43199678/
