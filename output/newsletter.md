@@ -1,4 +1,4 @@
-# 医学科学新闻推文候选草稿｜2026-12-22 12:12:07
+# 医学科学新闻推文候选草稿｜2026-12-23 11:38:43
 
 ## 1. 世界浙商网-康佰裕生物双引擎CAR-T 破解 AML 治疗困局，中国创新药再添硬核成果 - 世界浙商网
 
@@ -50,7 +50,7 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f898001f402ea010ec6771497875&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
 
 ---
 
@@ -77,43 +77,16 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 02 Dec 2026 02:08:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f898001f402ea010ec6771497875&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
+Bing News CN｜Wed, 02 Dec 2026 02:10:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06COS00&c=2610430144362531945&mkt=en-us
 
 ---
 
-## 4. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
+## 4. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险 - 央广财经
 
-【医学科学新闻】科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
-
-一、为什么重要
-Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Google News CN｜Tue, 15 Dec 2026 11:05:46 GMT｜https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5
-
----
-
-## 5. AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
-
-【医学科学新闻】AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
+【医学科学新闻】基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险 - 央广财经
 
 一、为什么重要
-Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
 围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
@@ -131,70 +104,16 @@ Bing News CN 发布的综合医学相关Medical news，值得关注其研究设�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Tue, 08 Dec 2026 19:12:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f89766bd49d284dfedbc9c72b92f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
+Google News CN｜Tue, 22 Dec 2026 09:38:44 GMT｜https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYk5xTDlZbXBoNmFqZnZodHpqTlJZYUFKaUFFTGYwMnRSWUs2OEVwd0FWZk5GVjVfT1E5UzFOWEdsQnpBQVcweXVTeGhfMEdSbzREVGt5b05IOGR1Z01fME44bEhzWHc5SmtBNUpZZw?oc=5
 
 ---
 
-## 6. 代谢/肥胖/糖尿病研究：Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.
+## 5. 吉利德科学(GILD.US)CAR-T疗法Zenddmya获FDA加速批准 多发性骨髓瘤治疗再添新选择
 
-【医学科学新闻】代谢/肥胖/糖尿病研究：Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.
-
-一、为什么重要
-The lancet. Diabetes & endocrinology 发布的代谢/肥胖/糖尿病相关RCT，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕代谢/肥胖/糖尿病方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-The lancet. Diabetes & endocrinology｜2026-Dec-18｜https://pubmed.ncbi.nlm.nih.gov/43211659/
-
----
-
-## 7. 心血管研究：Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.
-
-【医学科学新闻】心血管研究：Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.
+【医学科学新闻】吉利德科学(GILD.US)CAR-T疗法Zenddmya获FDA加速批准 多发性骨髓瘤治疗再添新选择
 
 一、为什么重要
-Nature communications 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Nature communications｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43206411/
-
----
-
-## 8. 肿瘤/血液肿瘤研究：Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.
-
-【医学科学新闻】肿瘤/血液肿瘤研究：Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.
-
-一、为什么重要
-The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
+Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
 围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
@@ -212,19 +131,19 @@ The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The New England journal of medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43013837/
+Bing News CN｜Tue, 22 Dec 2026 05:05:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2ft%2f2026-12-22%2fdoc-inkezkpi7147210.shtml&c=13468178341201242468&mkt=en-us
 
 ---
 
-## 9. 免疫/炎症研究：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.
+## 6. 肿瘤/血液肿瘤研究：High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial.
 
-【医学科学新闻】免疫/炎症研究：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.
+【医学科学新闻】肿瘤/血液肿瘤研究：High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial.
 
 一、为什么重要
-The New England journal of medicine 发布的免疫/炎症相关RCT，值得关注其研究设计、核心发现和转化边界。
+The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕免疫/炎症方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -239,11 +158,11 @@ The New England journal of medicine 发布的免疫/炎症相关RCT，值得关�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The New England journal of medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/42663312/
+The Lancet. Oncology｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43223208/
 
 ---
 
-## 10. 感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
+## 7. 感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
 
 【医学科学新闻】感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
 
@@ -270,7 +189,7 @@ JAMA internal medicine｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43222217/
 
 ---
 
-## 11. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
+## 8. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
 
 【医学科学新闻】重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
 
@@ -297,66 +216,12 @@ JAMA pediatrics｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43222190/
 
 ---
 
-## 12. 肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
+## 9. 综合医学研究：Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.
 
-【医学科学新闻】肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
-
-一、为什么重要
-JAMA oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-JAMA oncology｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43203486/
-
----
-
-## 13. 肿瘤/血液肿瘤研究：Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial.
-
-【医学科学新闻】肿瘤/血液肿瘤研究：Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial.
+【医学科学新闻】综合医学研究：Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.
 
 一、为什么重要
-Nature communications 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Nature communications｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43206402/
-
----
-
-## 14. 综合医学研究：Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.
-
-【医学科学新闻】综合医学研究：Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.
-
-一、为什么重要
-The New England journal of medicine 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+JAMA 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
 围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
@@ -374,19 +239,19 @@ The New England journal of medicine 发布的综合医学相关RCT，值得关�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The New England journal of medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/42911181/
+JAMA｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/42896534/
 
 ---
 
-## 15. 肿瘤/血液肿瘤研究：Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.
+## 10. 公共卫生/流行病学研究：HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.
 
-【医学科学新闻】肿瘤/血液肿瘤研究：Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.
+【医学科学新闻】公共卫生/流行病学研究：HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.
 
 一、为什么重要
-The New England journal of medicine 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
+JAMA 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕公共卫生/流行病学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -401,11 +266,38 @@ The New England journal of medicine 发布的肿瘤/血液肿瘤相关Phase 2 tr
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The New England journal of medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43198042/
+JAMA｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/43013314/
 
 ---
 
-## 16. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
+## 11. 心血管研究：Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.
+
+【医学科学新闻】心血管研究：Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.
+
+一、为什么重要
+JAMA 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+JAMA｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/42998244/
+
+---
+
+## 12. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
 
 【医学科学新闻】综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
 
@@ -432,15 +324,15 @@ JAMA internal medicine｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43222218/
 
 ---
 
-## 17. 感染/疫苗研究：Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.
+## 13. 心血管研究：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.
 
-【医学科学新闻】感染/疫苗研究：Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.
+【医学科学新闻】心血管研究：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.
 
 一、为什么重要
-The Lancet. Respiratory medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
+European heart journal 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕感染/疫苗方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -455,19 +347,19 @@ The Lancet. Respiratory medicine 发布的感染/疫苗相关RCT，值得关注�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The Lancet. Respiratory medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43205423/
+European heart journal｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/41667119/
 
 ---
 
-## 18. 感染/疫苗研究：Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease.
+## 14. 神经科学/神经疾病研究：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.
 
-【医学科学新闻】感染/疫苗研究：Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease.
+【医学科学新闻】神经科学/神经疾病研究：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.
 
 一、为什么重要
-The New England journal of medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
+Nature communications 发布的神经科学/神经疾病相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕感染/疫苗方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕神经科学/神经疾病方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -482,16 +374,16 @@ The New England journal of medicine 发布的感染/疫苗相关RCT，值得关�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-The New England journal of medicine｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43198049/
+Nature communications｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43223975/
 
 ---
 
-## 19. 肿瘤/血液肿瘤研究：Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.
+## 15. 肿瘤/血液肿瘤研究：Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.
 
-【医学科学新闻】肿瘤/血液肿瘤研究：Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.
+【医学科学新闻】肿瘤/血液肿瘤研究：Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.
 
 一、为什么重要
-JAMA oncology 发布的肿瘤/血液肿瘤相关Translational research，值得关注其研究设计、核心发现和转化边界。
+Nature communications 发布的肿瘤/血液肿瘤相关Guideline，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
 围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
@@ -509,11 +401,92 @@ JAMA oncology 发布的肿瘤/血液肿瘤相关Translational research，值得�
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-JAMA oncology｜2026-Dec-17｜https://pubmed.ncbi.nlm.nih.gov/43203449/
+Nature communications｜2026-Dec-21｜https://pubmed.ncbi.nlm.nih.gov/43223949/
 
 ---
 
-## 20. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
+## 16. 心血管研究：Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.
+
+【医学科学新闻】心血管研究：Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.
+
+一、为什么重要
+Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Circulation｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/43074159/
+
+---
+
+## 17. 心血管研究：Oral Relaxin Receptor Agonist AZD5462 in Participants With Chronic Heart Failure: Primary Results From the LUMINARA Trial.
+
+【医学科学新闻】心血管研究：Oral Relaxin Receptor Agonist AZD5462 in Participants With Chronic Heart Failure: Primary Results From the LUMINARA Trial.
+
+一、为什么重要
+Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Circulation｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/42668430/
+
+---
+
+## 18. 心血管研究：Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.
+
+【医学科学新闻】心血管研究：Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.
+
+一、为什么重要
+Annals of internal medicine 发布的心血管相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕心血管方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Annals of internal medicine｜2026-Dec-22｜https://pubmed.ncbi.nlm.nih.gov/43222715/
+
+---
+
+## 19. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
 
 【医学科学新闻】感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
 
@@ -537,5 +510,32 @@ Nature communications 发布的感染/疫苗相关RCT，值得关注其研究设
 
 七、参考信息
 Nature communications｜2026-Dec-18｜https://pubmed.ncbi.nlm.nih.gov/43212299/
+
+---
+
+## 20. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
+
+【医学科学新闻】肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
+
+一、为什么重要
+Nature Medicine 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Nature Medicine｜2026-12-11｜https://www.nature.com/articles/s41591-026-04841-5
 
 ---

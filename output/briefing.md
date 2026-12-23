@@ -1,9 +1,9 @@
-# 全医学科学新闻雷达｜2026-12-22 12:12:07
+# 全医学科学新闻雷达｜2026-12-23 11:38:43
 
 - 今日新闻：20 条
 - 中文来源：5 条
 - 国际来源：15 条
-- 顶刊论文：15 条
+- 顶刊论文：11 条
 - RCT/临床试验：14 条
 
 > RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
@@ -14,77 +14,77 @@
    - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 2. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f898001f402ea010ec6771497875&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 3. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f898001f402ea010ec6771497875&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2fdigi%2f2026-12-02%2fdoc-inkatexn9395829.shtml&c=3162209635238172464&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06COS00&c=2610430144362531945&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 科大汇聚全球专家推动心血管医疗发展| 香港科大 - HKUST
+4. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险 - 央广财经
    - 来源：Google News CN｜类型：Medical news｜分数：26
-   - 链接：https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJHSHNKT2pnaUNXVnF1RmROMTcwcEpCVHlIaDcxaVJMcktDX2FzbVVRU3h2TlhGMVowTXVzSTZIUzVoSXF4QnVtRHpjc0lQNFhnMmNZOXhqdXdUWU5JS0lZb2hlSlBuUTFud0ZiREs4ZWNYWUJ5T1JKbkdhUEFlZGdZRi16dFU4aXI4RjB2OTJFMVRnN0hXWjBocWhrZWMxUGhYdUcwYw?oc=5
-   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-5. AI设计的抗癌药物，在乳腺癌临床试验中表现如何？｜#科学资讯# #医学# #人工智能药物研发#
+   - 链接：https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYk5xTDlZbXBoNmFqZnZodHpqTlJZYUFKaUFFTGYwMnRSWUs2OEVwd0FWZk5GVjVfT1E5UzFOWEdsQnpBQVcweXVTeGhfMEdSbzREVGt5b05IOGR1Z01fME44bEhzWHc5SmtBNUpZZw?oc=5
+   - 简述：Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+5. 吉利德科学(GILD.US)CAR-T疗法Zenddmya获FDA加速批准 多发性骨髓瘤治疗再添新选择
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f89766bd49d284dfedbc9c72b92f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1112149560_122154728&c=17746684423200766610&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-6. 代谢/肥胖/糖尿病研究：Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.
-   - 来源：The lancet. Diabetes & endocrinology｜类型：RCT｜分数：102
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43211659/
-   - 简述：The lancet. Diabetes & endocrinology 发布的代谢/肥胖/糖尿病相关RCT，值得关注其研究设计、核心发现和转化边界。
-7. 心血管研究：Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.
-   - 来源：Nature communications｜类型：RCT｜分数：96
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43206411/
-   - 简述：Nature communications 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-8. 肿瘤/血液肿瘤研究：Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.
-   - 来源：The New England journal of medicine｜类型：RCT｜分数：96
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43013837/
-   - 简述：The New England journal of medicine 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-9. 免疫/炎症研究：Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.
-   - 来源：The New England journal of medicine｜类型：RCT｜分数：96
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42663312/
-   - 简述：The New England journal of medicine 发布的免疫/炎症相关RCT，值得关注其研究设计、核心发现和转化边界。
-10. 感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2ft%2f2026-12-22%2fdoc-inkezkpi7147210.shtml&c=13468178341201242468&mkt=en-us
+   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+6. 肿瘤/血液肿瘤研究：High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial.
+   - 来源：The Lancet. Oncology｜类型：Phase 3 trial｜分数：94
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43223208/
+   - 简述：The Lancet. Oncology 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
+7. 感染/疫苗研究：Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.
    - 来源：JAMA internal medicine｜类型：RCT｜分数：94
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43222217/
    - 简述：JAMA internal medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
-11. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
+8. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
    - 来源：JAMA pediatrics｜类型：RCT｜分数：88
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43222190/
    - 简述：JAMA pediatrics 发布的重症医学/急危重症相关RCT，值得关注其研究设计、核心发现和转化边界。
-12. 肿瘤/血液肿瘤研究：Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.
-   - 来源：JAMA oncology｜类型：RCT｜分数：88
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43203486/
-   - 简述：JAMA oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
-13. 肿瘤/血液肿瘤研究：Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial.
-   - 来源：Nature communications｜类型：Phase 2 trial｜分数：84
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43206402/
-   - 简述：Nature communications 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
-14. 综合医学研究：Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.
-   - 来源：The New England journal of medicine｜类型：RCT｜分数：83
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/42911181/
-   - 简述：The New England journal of medicine 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
-15. 肿瘤/血液肿瘤研究：Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.
-   - 来源：The New England journal of medicine｜类型：Phase 2 trial｜分数：78
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43198042/
-   - 简述：The New England journal of medicine 发布的肿瘤/血液肿瘤相关Phase 2 trial，值得关注其研究设计、核心发现和转化边界。
-16. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
+9. 综合医学研究：Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.
+   - 来源：JAMA｜类型：RCT｜分数：86
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42896534/
+   - 简述：JAMA 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+10. 公共卫生/流行病学研究：HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.
+   - 来源：JAMA｜类型：RCT｜分数：80
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43013314/
+   - 简述：JAMA 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
+11. 心血管研究：Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.
+   - 来源：JAMA｜类型：RCT｜分数：80
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42998244/
+   - 简述：JAMA 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+12. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
    - 来源：JAMA internal medicine｜类型：RCT｜分数：72
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43222218/
    - 简述：JAMA internal medicine 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
-17. 感染/疫苗研究：Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.
-   - 来源：The Lancet. Respiratory medicine｜类型：RCT｜分数：72
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43205423/
-   - 简述：The Lancet. Respiratory medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
-18. 感染/疫苗研究：Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease.
-   - 来源：The New England journal of medicine｜类型：RCT｜分数：69
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43198049/
-   - 简述：The New England journal of medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
-19. 肿瘤/血液肿瘤研究：Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.
-   - 来源：JAMA oncology｜类型：Translational research｜分数：68
-   - 链接：https://pubmed.ncbi.nlm.nih.gov/43203449/
-   - 简述：JAMA oncology 发布的肿瘤/血液肿瘤相关Translational research，值得关注其研究设计、核心发现和转化边界。
-20. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
+13. 心血管研究：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.
+   - 来源：European heart journal｜类型：RCT｜分数：68
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/41667119/
+   - 简述：European heart journal 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+14. 神经科学/神经疾病研究：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.
+   - 来源：Nature communications｜类型：Clinical trial｜分数：68
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43223975/
+   - 简述：Nature communications 发布的神经科学/神经疾病相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+15. 肿瘤/血液肿瘤研究：Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.
+   - 来源：Nature communications｜类型：Guideline｜分数：68
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43223949/
+   - 简述：Nature communications 发布的肿瘤/血液肿瘤相关Guideline，值得关注其研究设计、核心发现和转化边界。
+16. 心血管研究：Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.
+   - 来源：Circulation｜类型：RCT｜分数：66
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43074159/
+   - 简述：Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+17. 心血管研究：Oral Relaxin Receptor Agonist AZD5462 in Participants With Chronic Heart Failure: Primary Results From the LUMINARA Trial.
+   - 来源：Circulation｜类型：RCT｜分数：66
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/42668430/
+   - 简述：Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+18. 心血管研究：Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.
+   - 来源：Annals of internal medicine｜类型：Clinical trial｜分数：64
+   - 链接：https://pubmed.ncbi.nlm.nih.gov/43222715/
+   - 简述：Annals of internal medicine 发布的心血管相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
+19. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
    - 来源：Nature communications｜类型：RCT｜分数：64
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43212299/
    - 简述：Nature communications 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
+20. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
+   - 来源：Nature Medicine｜类型：Phase 3 trial｜分数：63
+   - 链接：https://www.nature.com/articles/s41591-026-04841-5
+   - 简述：Nature Medicine 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
