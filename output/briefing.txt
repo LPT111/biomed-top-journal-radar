@@ -1,31 +1,32 @@
-【Biomed Radar】今日医学科学新闻已更新｜2026-12-23 11:38:43
+【Biomed Radar】今日医学科学新闻已更新｜2026-12-24 11:41:49
 今日 20 条：中文来源 5 条｜国际来源 15 条
 
 RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
-1. 世界浙商网-康佰裕生物双引擎CAR-T 破解 AML 治疗困局，中国创新药再添硬核成果 - 世界浙商网
-Google News CN｜Medical news｜Score 26
-Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcmFXNzY0a1lydzdVdjdoTXFRRWlGVnVQZ2hmamM0WWRDMlh1bWxjdmRJRE1yUktLdnQ5ZVRTRWRIRTctNFNHbi1WcHVfZVlBWlE?oc=5
+medrxiv: HTTPError('500 Server Error: Internal Server Error for url: https://api.biorxiv.org/details/medrxiv/2026-12-17/2026-12-24/0')
+1. 2026 ESMO Asia中外对话丨循证盘点，向新而行——驱动基因阴性NSCLC免疫治疗进展年度盘点
+Bing News CN｜Medical news｜Score 27
+Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c947ecb544523a65149bb92706883&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261223A0G57X00&c=2989383014077157370&mkt=en-us
 
-2. 从实验室到临床：细胞与基因治疗的临床试验及转化
+2. 中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
 Bing News CN｜Medical news｜Score 26
-Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN 发布的生物医药/细胞与基因治疗相关Medical news，值得关注其研究设计、核心发现和转化边界。
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c947ecb544523a65149bb92706883&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34769670&c=13153787494384857645&mkt=en-us
 
-3. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
-Bing News CN｜Medical news｜Score 26
-Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06COS00&c=2610430144362531945&mkt=en-us
-
-4. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布，近八成体检人群眼底存在异常，为超3万人次有效预警失明风险 - 央广财经
+3. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
 Google News CN｜Medical news｜Score 26
 Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-https://news.google.com/rss/articles/CBMib0FVX3lxTE5tYk5xTDlZbXBoNmFqZnZodHpqTlJZYUFKaUFFTGYwMnRSWUs2OEVwd0FWZk5GVjVfT1E5UzFOWEdsQnpBQVcweXVTeGhfMEdSbzREVGt5b05IOGR1Z01fME44bEhzWHc5SmtBNUpZZw?oc=5
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oUDNaT0RzTHdnQ1BVOFR3aGJEOHZ5bi1iU25hNnpFRkJYaFlKOXFKQ3VqYnpnQkx6Z1pTQ3dGUWVRdTBGcGtUYVo5eUFteHlEckV2UU40c2Q1Q19EOXhWLQ?oc=5
 
-5. 吉利德科学(GILD.US)CAR-T疗法Zenddmya获FDA加速批准 多发性骨髓瘤治疗再添新选择
+4. 从实验室到临床：细胞与基因治疗的临床试验及转化
 Bing News CN｜Medical news｜Score 26
 Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b42454c51474e9b6fc9905efbbece&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2ft%2f2026-12-22%2fdoc-inkezkpi7147210.shtml&c=13468178341201242468&mkt=en-us
+http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c947ecb544523a65149bb92706883&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+
+5. “抗癌针”价格直降百万！CAR-T医疗服务费用纳入医保支付 - 新蓝网
+Google News CN｜Medical news｜Score 26
+Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FMmJ3Y2hWWU1Gb25mMTJkWlA5d2pEYmJQTDBnaGhRM0hERTE3d2ZsZmhKenJSS01FeGdNSWNRWUNCendMNDFEc3dJa1oxZUU?oc=5
 
 6. 肿瘤/血液肿瘤研究：High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial.
 The Lancet. Oncology｜Phase 3 trial｜Score 94
@@ -37,67 +38,67 @@ JAMA internal medicine｜RCT｜Score 94
 JAMA internal medicine 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43222217/
 
-8. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
+8. 肿瘤/血液肿瘤研究：Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma: A Randomized Clinical Trial.
+JAMA oncology｜RCT｜Score 88
+JAMA oncology 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43231476/
+
+9. 重症医学/急危重症研究：Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.
 JAMA pediatrics｜RCT｜Score 88
 JAMA pediatrics 发布的重症医学/急危重症相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43222190/
 
-9. 综合医学研究：Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.
+10. 综合医学研究：Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.
 JAMA｜RCT｜Score 86
 JAMA 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42896534/
 
-10. 公共卫生/流行病学研究：HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.
+11. 心血管研究：Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials.
+JAMA cardiology｜RCT｜Score 80
+JAMA cardiology 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43231480/
+
+12. 肿瘤/血液肿瘤研究：Tracer Strategies for Sentinel Lymph Node Identification in Breast Cancer: A Systematic Review and Network Meta-Analysis.
+JAMA surgery｜RCT｜Score 80
+JAMA surgery 发布的肿瘤/血液肿瘤相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43231472/
+
+13. 医疗AI/数字医学研究：Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound.
+Nature biomedical engineering｜RCT｜Score 80
+Nature biomedical engineering 发布的医疗AI/数字医学相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43228893/
+
+14. 生物医药/细胞与基因治疗研究：Clinical and patient-reported outcomes with mepolizumab in chronic obstructive pulmonary disease with an eosinophilic phenotype: pooled analysis of randomised, double-blind, placebo-controlled, phase 3 trials.
+The Lancet. Respiratory medicine｜RCT｜Score 80
+The Lancet. Respiratory medicine 发布的生物医药/细胞与基因治疗相关RCT，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43227953/
+
+15. 公共卫生/流行病学研究：HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.
 JAMA｜RCT｜Score 80
 JAMA 发布的公共卫生/流行病学相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43013314/
 
-11. 心血管研究：Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.
+16. 心血管研究：Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.
 JAMA｜RCT｜Score 80
 JAMA 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/42998244/
 
-12. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
+17. 心血管研究：Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure.
+JAMA cardiology｜Translational research｜Score 76
+JAMA cardiology 发布的心血管相关Translational research，值得关注其研究设计、核心发现和转化边界。
+https://pubmed.ncbi.nlm.nih.gov/43231475/
+
+18. 综合医学研究：Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial.
 JAMA internal medicine｜RCT｜Score 72
 JAMA internal medicine 发布的综合医学相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43222218/
 
-13. 心血管研究：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.
+19. 心血管研究：Quadruple vs triple therapy for resistant hypertension: the QUADRO trial.
 European heart journal｜RCT｜Score 68
 European heart journal 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/41667119/
 
-14. 神经科学/神经疾病研究：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.
+20. 神经科学/神经疾病研究：A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.
 Nature communications｜Clinical trial｜Score 68
 Nature communications 发布的神经科学/神经疾病相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
 https://pubmed.ncbi.nlm.nih.gov/43223975/
-
-15. 肿瘤/血液肿瘤研究：Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.
-Nature communications｜Guideline｜Score 68
-Nature communications 发布的肿瘤/血液肿瘤相关Guideline，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43223949/
-
-16. 心血管研究：Transcatheter Edge-to-Edge Repair for Severe Isolated Tricuspid Regurgitation After Extended Follow-Up: The TRI-FR Randomized Clinical Trial.
-Circulation｜RCT｜Score 66
-Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43074159/
-
-17. 心血管研究：Oral Relaxin Receptor Agonist AZD5462 in Participants With Chronic Heart Failure: Primary Results From the LUMINARA Trial.
-Circulation｜RCT｜Score 66
-Circulation 发布的心血管相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/42668430/
-
-18. 心血管研究：Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.
-Annals of internal medicine｜Clinical trial｜Score 64
-Annals of internal medicine 发布的心血管相关Clinical trial，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43222715/
-
-19. 感染/疫苗研究：Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.
-Nature communications｜RCT｜Score 64
-Nature communications 发布的感染/疫苗相关RCT，值得关注其研究设计、核心发现和转化边界。
-https://pubmed.ncbi.nlm.nih.gov/43212299/
-
-20. 肿瘤/血液肿瘤研究：Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial
-Nature Medicine｜Phase 3 trial｜Score 63
-Nature Medicine 发布的肿瘤/血液肿瘤相关Phase 3 trial，值得关注其研究设计、核心发现和转化边界。
-https://www.nature.com/articles/s41591-026-04841-5
