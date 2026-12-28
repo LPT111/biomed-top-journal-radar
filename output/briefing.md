@@ -1,4 +1,4 @@
-# 全医学科学新闻雷达｜2026-12-27 10:51:02
+# 全医学科学新闻雷达｜2026-12-28 11:17:42
 
 - 今日新闻：20 条
 - 中文来源：5 条
@@ -6,31 +6,30 @@
 - 顶刊论文：15 条
 - RCT/临床试验：8 条
 
-> Google News CN: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 > RSS JAMA: RuntimeError(SAXParseException('not well-formed (invalid token)'))
 > RSS Nature Medicine: RuntimeError(SAXParseException('syntax error'))
 > RSS Nature: RuntimeError(SAXParseException('syntax error'))
 ## 今日 20 条
-1. 抗疟疾药青蒿素的新身份：或许能成为提升血小板的“生力军” ｜#科学资讯# #医学# #青蒿素#
-   - 来源：Bing News CN｜类型：Medical news｜分数：27
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d17ee5c4d028a3496cc533eaa5b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119935221_122154728&c=13475171026618070722&mkt=en-us
-   - 简述：Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-2. 中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
+1. 中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34769670&c=13153787494384857645&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d4d731f0410aa2fb4d24aa04ab9b&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34769670&c=13153787494384857645&mkt=en-us
    - 简述：Bing News CN 发布的生物医药/细胞与基因治疗相关Medical news，值得关注其研究设计、核心发现和转化边界。
-3. 一针CAR-T之外，血液肿瘤治疗走到哪一步了？丨医席谈
-   - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119025756_120244154&c=14138539178230248504&mkt=en-us
-   - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
-4. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
+2. 美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基 - QQ News
+   - 来源：Google News CN｜类型：Medical news｜分数：26
+   - 链接：https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TGhpSkVONThyakpjLWdrM0JvSFVGUllHa3NKQ2lrTFVMTXdRLWRueDlYbVBfWmZKWDFvV3JUTTFjeTJIdUJHUEtrMzBkcDhsQlVSdTNB?oc=5
+   - 简述：Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
+3. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
    - 来源：Google News CN｜类型：Medical news｜分数：26
    - 链接：https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oUDNaT0RzTHdnQ1BVOFR3aGJEOHZ5bi1iU25hNnpFRkJYaFlKOXFKQ3VqYnpnQkx6Z1pTQ3dGUWVRdTBGcGtUYVo5eUFteHlEckV2UU40c2Q1Q19EOXhWLQ?oc=5
    - 简述：Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-5. 从实验室到临床：细胞与基因治疗的临床试验及转化
+4. 从实验室到临床：细胞与基因治疗的临床试验及转化
    - 来源：Bing News CN｜类型：Medical news｜分数：26
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d4d731f0410aa2fb4d24aa04ab9b&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
    - 简述：Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+5. “抗癌针”价格直降百万！CAR-T医疗服务费用纳入医保支付 - 新蓝网
+   - 来源：Google News CN｜类型：Medical news｜分数：26
+   - 链接：https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FMmJ3Y2hWWU1Gb25mMTJkWlA5d2pEYmJQTDBnaGhRM0hERTE3d2ZsZmhKenJSS01FeGdNSWNRWUNCendMNDFEc3dJa1oxZUU?oc=5
+   - 简述：Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
 6. 肿瘤/血液肿瘤研究：Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE): a single-centre, open-label, phase 2, randomised controlled trial.
    - 来源：The Lancet. Oncology｜类型：RCT｜分数：102
    - 链接：https://pubmed.ncbi.nlm.nih.gov/43233992/

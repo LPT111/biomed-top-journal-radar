@@ -1,33 +1,6 @@
-# 医学科学新闻推文候选草稿｜2026-12-27 10:51:02
+# 医学科学新闻推文候选草稿｜2026-12-28 11:17:42
 
-## 1. 抗疟疾药青蒿素的新身份：或许能成为提升血小板的“生力军” ｜#科学资讯# #医学# #青蒿素#
-
-【医学科学新闻】抗疟疾药青蒿素的新身份：或许能成为提升血小板的“生力军” ｜#科学资讯# #医学# #青蒿素#
-
-一、为什么重要
-Bing News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
-
-二、研究怎么做
-围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
-
-三、主要发现
-自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
-
-四、对临床/科研的意义
-可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
-
-五、需要谨慎解读的地方
-当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
-
-六、小满点评
-先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
-
-七、参考信息
-Bing News CN｜Fri, 25 Dec 2026 16:04:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d17ee5c4d028a3496cc533eaa5b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119935221_122154728&c=13475171026618070722&mkt=en-us
-
----
-
-## 2. 中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
+## 1. 中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
 
 【医学科学新闻】中国学者一作Nature：体内旁系同源基因筛选，发现肿瘤免疫冗余抑制因子RNF19A/B，带来癌症治疗新靶点
 
@@ -50,19 +23,19 @@ Bing News CN 发布的生物医药/细胞与基因治疗相关Medical news，值
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 23 Dec 2026 22:34:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34769670&c=13153787494384857645&mkt=en-us
+Bing News CN｜Wed, 23 Dec 2026 22:34:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d4d731f0410aa2fb4d24aa04ab9b&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34769670&c=13153787494384857645&mkt=en-us
 
 ---
 
-## 3. 一针CAR-T之外，血液肿瘤治疗走到哪一步了？丨医席谈
+## 2. 美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基 - QQ News
 
-【医学科学新闻】一针CAR-T之外，血液肿瘤治疗走到哪一步了？丨医席谈
+【医学科学新闻】美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基 - QQ News
 
 一、为什么重要
-Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+Google News CN 发布的综合医学相关Medical news，值得关注其研究设计、核心发现和转化边界。
 
 二、研究怎么做
-围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+围绕综合医学方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
 
 三、主要发现
 自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
@@ -77,11 +50,11 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 23 Dec 2026 22:01:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fwww.sohu.com%2fa%2f1119025756_120244154&c=14138539178230248504&mkt=en-us
+Google News CN｜Wed, 23 Dec 2026 07:03:11 GMT｜https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TGhpSkVONThyakpjLWdrM0JvSFVGUllHa3NKQ2lrTFVMTXdRLWRueDlYbVBfWmZKWDFvV3JUTTFjeTJIdUJHUEtrMzBkcDhsQlVSdTNB?oc=5
 
 ---
 
-## 4. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
+## 3. 基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
 
 【医学科学新闻】基于视网膜AI的《七百万体检人群健康蓝皮书》发布 - ThePaper.cn
 
@@ -108,7 +81,7 @@ Google News CN｜Wed, 23 Dec 2026 03:26:22 GMT｜https://news.google.com/rss/art
 
 ---
 
-## 5. 从实验室到临床：细胞与基因治疗的临床试验及转化
+## 4. 从实验室到临床：细胞与基因治疗的临床试验及转化
 
 【医学科学新闻】从实验室到临床：细胞与基因治疗的临床试验及转化
 
@@ -131,7 +104,34 @@ Bing News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研
 先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
 
 七、参考信息
-Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307d1842ff41c98f640ba0a4952caa&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+Bing News CN｜Wed, 11 Dec 2024 06:18:00 GMT｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d4d731f0410aa2fb4d24aa04ab9b&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
+
+---
+
+## 5. “抗癌针”价格直降百万！CAR-T医疗服务费用纳入医保支付 - 新蓝网
+
+【医学科学新闻】“抗癌针”价格直降百万！CAR-T医疗服务费用纳入医保支付 - 新蓝网
+
+一、为什么重要
+Google News CN 发布的肿瘤/血液肿瘤相关Medical news，值得关注其研究设计、核心发现和转化边界。
+
+二、研究怎么做
+围绕肿瘤/血液肿瘤方向开展研究或报道，具体研究对象、干预/暴露因素和主要终点需以原文为准。
+
+三、主要发现
+自动摘要暂不能可靠提取定量结果；建议优先核对主要终点、效应量、安全性和统计学显著性。
+
+四、对临床/科研的意义
+可作为医学科研选题、医院公众号选题或 CGTN 医疗科技报道的候选素材。
+
+五、需要谨慎解读的地方
+当前为自动抓取与规则总结，未替代人工阅读全文；疗效、样本量、统计学结果、利益冲突和适用人群需进一步核验。
+
+六、小满点评
+先把它放进候选池，重点看是否改变诊疗路径、提出新机制或提供可转化技术线索。
+
+七、参考信息
+Google News CN｜Tue, 22 Dec 2026 23:18:00 GMT｜https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FMmJ3Y2hWWU1Gb25mMTJkWlA5d2pEYmJQTDBnaGhRM0hERTE3d2ZsZmhKenJSS01FeGdNSWNRWUNCendMNDFEc3dJa1oxZUU?oc=5
 
 ---
 
