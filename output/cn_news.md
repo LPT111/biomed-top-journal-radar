@@ -1,27 +1,27 @@
 # 中文医学科学新闻
 
-1. 抗癌药物如何“跨界”治疗遗传性血管疾病？一项临床试验带来的新希望 ｜#科学资讯# #医学# #血管疾病#
-   - 来源：Bing News CN
-   - 时间：Tue, 29 Dec 2026 08:07:00 GMT
-   - 摘要：这条内容聚焦综合医学。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：对于遗传性出血性毛细血管扩张症（Hereditary Hemorrhagic Telangiectasia，简称HHT）患者来说，频繁的鼻出血和消化道出血不仅是生活中的巨大困扰，长期失血导致的贫血更是严重威胁着他们的健康。由于目前尚无针对该疾病的特效药物，患者往往只能依赖反复的铁剂输注或输血来维持生命。 从癌症治疗中寻找新方案 最近，发表在《柳叶刀-血液学》（The Lancet Haematol ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347de1d2e84d55ad052fca5104b05c&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121641470_122154728&c=16581469335202274809&mkt=en-us
-2. 美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基 - QQ News
+1. 复星医药12月30日回应CAR-T细胞治疗话题：公司拥有中国境内首个获批上市的CAR-T产品奕凯达 - 证券之星
    - 来源：Google News CN
-   - 时间：Wed, 23 Dec 2026 07:03:11 GMT
-   - 摘要：这条内容聚焦综合医学。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TGhpSkVONThyakpjLWdrM0JvSFVGUllHa3NKQ2lrTFVMTXdRLWRueDlYbVBfWmZKWDFvV3JUTTFjeTJIdUJHUEtrMzBkcDhsQlVSdTNB?oc=5" target="_blank">美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基</a>&nbsp;&nbsp;<font color="#6f6f6f">QQ News</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TGhpSkVONThyakpjLWdrM0JvSFVGUllHa3NKQ2lrTFVMTXdRLWRueDlYbVBfWmZKWDFvV3JUTTFjeTJIdUJHUEtrMzBkcDhsQlVSdTNB?oc=5
-3. 从实验室到临床：细胞与基因治疗的临床试验及转化
+   - 时间：Wed, 30 Dec 2026 23:03:42 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QNDQ4cVBaRFIyLWFuZHBKZk4xa1k0azd4MkNZZExDdjVpQi1NN0Q4bElYUDZhb05HOUROUXdsMWpvczhZbkdWLTJweVp3NEgyUnA0bVNfNkJlNDBnTlVKVGF3?oc=5" target="_blank">复星医药12月30日回应CAR-T细胞治疗话题：公司拥有中国境内首个获批上市的CAR-T产品奕凯达</a>&nbsp;&nbsp;<font color="#6f6f6f">证券之星</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QNDQ4cVBaRFIyLWFuZHBKZk4xa1k0azd4MkNZZExDdjVpQi1NN0Q4bElYUDZhb05HOUROUXdsMWpvczhZbkdWLTJweVp3NEgyUnA0bVNfNkJlNDBnTlVKVGF3?oc=5
+2. 马大为院士谈AI新药研发：实验验证仍不可替代
    - 来源：Bing News CN
-   - 时间：Wed, 11 Dec 2024 06:18:00 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：我们正处在医学变革的时代，基因与细胞治疗的巨大潜力，即将彻底改变一系列疾病的治疗。近年来，细胞与基因治疗领域所取得的进展令人瞩目，其中开创性的一个例子就是CAR-T细胞疗法。 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347de2bc5240caa7feaac630a59b8d&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2024%2f12%2f535631.shtm&c=6642841753825463524&mkt=en-us
-4. 谷歌 DeepMind 发布开放模型 CellGemma，有望破解癌细胞对 CAR-T 疗法耐药难题
+   - 时间：Wed, 30 Dec 2026 11:15:00 GMT
+   - 摘要：这条内容聚焦综合医学。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：中国科学院院士、中科院上海有机化学研究所研究员马大为在深圳创新发展研究院院士报告厅发表演讲，围绕AI时代中国创新药研发的机遇与挑战，分享了他的判断。他指出，中国生物医药正从跟踪性创新为主的1.0时代迈向差异化突破的2.0时代。在他看来，新药研发既可在成熟靶点上优化疗效、安全性和成本，也可从中草药等天然资源中寻找新分子，但无论走哪条路线，都需要科研机构与企业深度合作及长期资本支持。从1.0到2.0： ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d1837b54468c85c147bfc920b8c4&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261231A04D4G00&c=8783200941442990553&mkt=en-us
+3. 2026年，哪些医学研究值得关注？《新英格兰医学杂志》选出这12项
    - 来源：Bing News CN
-   - 时间：Wed, 02 Dec 2026 02:10:00 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：IT之家 12 月 2 日消息，当地时间 12 月 1 日，谷歌 DeepMind 发布了基于 Gemma 4 的开放模型 CellGemma，用于预测人体细胞对药物的反应。初步实验室测试显示，该模型有望攻克癌细胞对 CAR-T 细胞疗法的耐药问题。IT之家注意到，谷歌 DeepMind 称 CellGemma ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347de2bc5240caa7feaac630a59b8d&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06COS00&c=2610430144362531945&mkt=en-us
-5. 全国首家淋巴瘤卓越T细胞疗法中心在汉揭牌，复发难治患者免疫治疗可专享
+   - 时间：Wed, 30 Dec 2026 09:35:00 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：编者按：长期以来被视为难以成药的RAS靶点，如今迎来新的突破。一款口服小分子药物让部分胰腺癌患者的中位总生存期达到化疗组的两倍。通过直接编辑人体内的基因，研究人员正探索一次给药、长期降低“坏胆固醇”水平的可能。已为血液肿瘤患者带来治疗突破的CAR-T细胞疗法，也正在自身免疫性疾病领域展现出新的潜力…… 近日，国际权威医学期刊《新英格兰医学杂志》（NEJM）发布了2026年度值得关注的医学论文合集（ ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d1837b54468c85c147bfc920b8c4&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121953683_121948383&c=1210139486346143691&mkt=en-us
+4. 源井KO细胞支持肝癌研究：补体C5a如何影响抗肿瘤免疫？
    - 来源：Bing News CN
-   - 时间：Tue, 29 Dec 2026 11:06:00 GMT
-   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：湖北日报讯（记者龙华、通讯员李韵熙）12月19日，全国首家淋巴瘤卓越T细胞疗法中心在华中科技大学附属同济医院血液内科揭牌。该中心将面向华中地区复发难治淋巴瘤患者，提供一体化免疫治疗服务。 同济医院淋巴瘤卓越T细胞疗法中心揭牌。（受访单位供图） 据了解，该中心建设获教育部产学合作协同育人项目支持，重点针对弥漫大B细胞淋巴瘤患者，围绕T细胞衔接器双抗、CAR-T、抗体药物偶联物等免疫治疗手段开展临床诊 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
-   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347de2bc5240caa7feaac630a59b8d&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121678748_121222489&c=18199326705177452786&mkt=en-us
+   - 时间：Wed, 30 Dec 2026 06:46:00 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Bing News CN，类型初步识别为Medical news。摘要信息显示：补体系统不仅参与机体免疫反应，也可能影响肿瘤的发生发展。补体C5a是否会帮助肿瘤逃避免疫攻击？复旦大学附属中山医院肝癌研究所团队在 Cancer Letters 发表论文，对这一问题进行了探索。研究人员利用CRISPR/Cas9技术构建C3和C5敲除的Hepa 1-6小鼠肝癌细胞。 结果发现，敲除C5后，小鼠体内的肿瘤生长受到抑制，提示C5可能参与促进肝癌进展。进一步研究发现，C5a能够促进肿瘤相 ... 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d184392a48a2b8a1f8a2e3c5bf84&url=https%3a%2f%2fwww.sohu.com%2fa%2f1121835600_120267984&c=5038462560624947688&mkt=en-us
+5. 北京首款CAR-T细胞治疗药品从获批走向临床 - 新京报
+   - 来源：Google News CN
+   - 时间：Wed, 30 Dec 2026 02:38:00 GMT
+   - 摘要：这条内容聚焦肿瘤/血液肿瘤。来源为Google News CN，类型初步识别为Medical news。摘要信息显示：<a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE52cGNhb0lLZkpoQTE0ZGhITl8wWDE3MjNYMnVHUlBCSU4tMXVfdUhwT1Y4LUhxVkMzZGZuaDhCeTZMbGlYRUVHS0w3OHBqV0h6S3RZaklOT2V0WTRfWjhDV2lSYnk?oc=5" target="_blank">北京首款CAR-T细胞治疗药品从获批走向临床</a>&nbsp;&nbsp;<font color="#6f6f6f">新京报</font> 该摘要由规则模板生成，适合快速浏览，不替代人工阅读全文。
+   - 链接：https://news.google.com/rss/articles/CBMiZEFVX3lxTE52cGNhb0lLZkpoQTE0ZGhITl8wWDE3MjNYMnVHUlBCSU4tMXVfdUhwT1Y4LUhxVkMzZGZuaDhCeTZMbGlYRUVHS0w3OHBqV0h6S3RZaklOT2V0WTRfWjhDV2lSYnk?oc=5
